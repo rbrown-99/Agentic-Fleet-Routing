@@ -8,33 +8,64 @@
 
 ## How the Solution Works
 
-Agentic Fleet Routing separates **hard combinatorial math and safety compliance** from **conversational AI orchestration**:
+Agentic Fleet Routing separates **commercial truck road physics**, **combinatorial vehicle routing math**, and **deterministic safety validation** from **conversational AI orchestration**. Azure Maps provides the commercial truck road distances and turn-by-turn geometry, **Google OR-Tools** + **deterministic Python domain passes** build and sequence the routes, and **AI Agents (via MCP)** sit on top to explain, run what-ifs, and orchestrate edits without ever hallucinating a route or bypassing safety rules:
 
-```mermaid
-flowchart LR
-    U([Dispatcher / Presenter]) --> FE[React + TypeScript SPA<br/>Map · Manual Editor · Demo]
-    FE -->|Upload or pick synthetic .xlsx| PARSE[/FastAPI Parser &<br/>DC Profile Engine/]
-    PARSE -->|Ordered store coordinates| MAPS[Azure Maps Truck API<br/>Commercial Route Matrix + 7-day Redis Cache]
-    MAPS -->|NxN Truck Miles & Drive Minutes| ORT[Google OR-Tools VRP Solver<br/>Multi-Start Guided Local Search]
-    ORT -->|Post-solve passes &DOT/HOS checks| VAL[Deterministic Validator &<br/>Manual Route Editor]
-    VAL -->|Excel · PDF · WMS JSON| EXP[Dispatch Exports]
-    FE <-->|Natural-language what-ifs & edits| AGENT{{"Microsoft Agent Framework<br/>+ 16 FastMCP Tools<br/>(Azure OpenAI Responses API)"}}
-    AGENT <-->|In-process ASGI tool calls| VAL
+```text
+Excel Order Boards + Store Rules + Staffing
+                    │
+                    ▼
+   1. Typed Ingestion & Demand Shaping (Python / Pandas / OpenPyXL / Pydantic)
+                    │
+                    ▼
+   2. Azure Maps Commercial Truck API  ──► N × N Truck Travel-Time & Mileage Matrix (7-day Redis cache)
+                    │
+                    ▼
+   3. Google OR-Tools (CVRPTW Solver)  ──► Multi-start Guided Local Search builds optimal truck tours
+                    │
+                    ▼
+   4. Python Fleet Post-Passes         ──► LCV doubles (45+45 / 48+28), Relay hubs, Cold-chain bulkheads
+                    │
+                    ▼
+   5. Azure Maps Truck Directions      ──► Certifies final highway legs + draws real road polylines
+                    │
+                    ▼
+   6. Deterministic Validator & Editor ──► Hard compliance check, Readiness gate, Sub-second drag/split edits
+                    │
+                    ▼
+   7. Agentic Layer (Agent Framework + Azure OpenAI + 16-tool FastMCP Server)
 ```
 
-1. **Azure Maps Commercial Truck Route Matrix (`backend/src/solver/cost_matrix.py`)**:
-   - Azure Maps does **not** decide which stops share a truck. Instead, given $N$ unique locations (depot + stores), it computes the **$N \times N$ commercial truck travel-time and road-mileage matrix** (accounting for truck road classes and speeds) and caches that matrix in Redis for 7 days. When offline (`REQUIRE_AZURE_MAPS=false`), the solver falls back to straight-line road-factor distances at `$0` cost.
-2. **Google OR-Tools CP/VRP Solver (`backend/src/solver/vrp_solver.py`)**:
-   - Consumes the $N \times N$ road matrix and solves the **Capacitated Vehicle Routing Problem with Time Windows (CVRPTW)** via **Guided Local Search** across parallel multi-start trajectories (`Thorough` mode).
-   - Enforces trailer weight & stop-degraded cube caps, cold-chain temperature segregation (ambient / cooler / freezer bulkheads), store trailer-length limits, delivery windows & curfews, and DOT Hours-of-Service (`11h` driving / `14h` on-duty).
-   - Runs domain post-optimization passes: LCV doubles consolidation (`45+45`, `48+28`, `40+40`), hub-and-spoke relay decomposition, trailer right-sizing, far-route top-off splits, and layover pair consolidation.
-3. **Deterministic Validator & Sub-Second Manual Route Editor (`backend/src/api/plan_editor.py`)**:
-   - Every route is audited by Python validators (`route_validator.py`, `rules/jurisdiction.py`) — **never** by the LLM — to determine release readiness.
-   - Dispatchers can drag stops between routes, split partial stops by **pallet count** or **cube**, spin stops onto `+ New route`, swap trailer equipment, record warehouse over-cube approvals, and **Undo / Reset** in sub-second round-trips.
-4. **Microsoft Agent Framework + 16 FastMCP Tools (`mcp-server/src/server.py`, `backend/src/api/agent.py`)**:
-   - Two specialized agents powered by **Azure OpenAI** (`Responses` API):
-     - **Routing Copilot**: Calls 16 typed FastMCP tools in-process (`optimize`, `reoptimize`, `validate`, `explain`, `move_stops`, `delay_impact`, `plan_relays`, `sensitivity_lcv`, `mark_paired_routes`, `compare`, `get_staffing`, `update_staffing`, etc.) to run natural-language what-ifs and explain route trade-offs.
-     - **Architecture Copilot**: Grounded Q&A assistant on the **Architecture** tab explaining topology, security, and extensibility.
+### Role of Each Major Tool & Component
+
+1. **Azure Maps Commercial Truck API (`Route Matrix` + `Route Directions`) — *The Road Physics***
+   - **Before solving (`Route Matrix`, `backend/src/solver/cost_matrix.py`):** Given $N$ unique locations (1 DC + stores), Azure Maps does **not** decide which truck goes where. Instead, we call its commercial truck `Route Matrix` API (chunked with retry/backoff) to compute the **$N \times N$ truck travel-time and road-mileage table** between every pair of locations, accounting for truck-legal roads, commercial speeds, and traffic. That matrix is cached in **Azure Managed Redis** for 7 days so re-solves and what-if sweeps cost `$0`. When offline (`REQUIRE_AZURE_MAPS=false`), it falls back to straight-line road-factor distances at `$0`.
+   - **After solving (`Route Directions`):** Certifies the final driven legs (verifying interstate/motorway compliance for long combination vehicles) and returns the actual highway polylines rendered on the map.
+
+2. **Google OR-Tools (`RoutingModel` / CP-SAT & Guided Local Search) — *The Mathematical Optimization Brain***
+   - Consumes the $N \times N$ truck travel-time/mileage matrix + shaped store orders and solves the **Capacitated Vehicle Routing Problem with Time Windows (CVRPTW)** (`backend/src/solver/vrp_solver.py`).
+   - Decides **how many trucks to dispatch, which stores ride together, and the exact stop sequence** to minimize real operating cost (`drive minutes × rate + non-drive service minutes × rate + fixed cost per dispatch`).
+   - Simultaneously enforces hard constraints inside the search: trailer weight caps, stop-degraded cube caps, store delivery windows, curfews, max stops per truck, and DOT Hours of Service (`11h` drive / `14h` on-duty).
+   - In **Thorough mode**, spins up **4 to 8 parallel worker processes** with slightly perturbed arc-cost seeds on the same distance matrix and keeps the lowest-cost zero-violation plan.
+
+3. **Custom Python Domain Post-Passes & Deterministic Validator — *Real-World Retail Fleet Rules***
+   - Generic VRP solvers do not natively know retail cold-chain or Western LCV fleet operations, so deterministic Python passes refine OR-Tools' base tours:
+     - **LCV Doubles & Lead/Pup Loading:** Pairs compatible single routes into `40+40`, `45+45`, `48+28`, or `53+28` sets of doubles, assigns separate WMS lead/pup route numbers, keeps the heavier trailer in front, and separates incompatible freight across trailers.
+     - **Hub-and-Spoke Relays:** Decomposes long out-of-state hauls into shuttle-driver + local-delivery-driver relay turns at satellite yards, capped by daily driver staffing.
+     - **Cold-Chain Bulkheads & Nose-Loading:** Enforces pallet bulkhead limits (e.g., max 22 Frozen pallets on a combo trailer), Frozen-last stop ordering, dedicated morning `26'` Express trucks, and far-route top-off splits.
+   - **Deterministic Readiness Gate & Manual Route Editor (`backend/src/api/plan_editor.py`):** Pure Python validates 100% freight conservation, legal state trailer lengths, HOS, and windows to set release status (`release_ready` vs. `action_required`). Dispatchers get sub-second manual drag-and-drop stop moves, partial pallet/cube splits, `+ New route` spin-offs, trailer swaps, and a 20-step Undo/Reset stack without waiting for a full VRP re-solve.
+
+4. **Microsoft Agent Framework + Azure OpenAI (`Responses` API) + FastMCP (`R-MCP`) — *The Agentic Layer***
+   - **Microsoft Agent Framework (`agent-framework-core` / `agent-framework-openai`):** Runs two specialized agents in FastAPI:
+     - **Routing Copilot:** Lets dispatchers ask natural-language questions (*"Why is R04 flagged?"*, *"Move store 155 onto R02"*, *"What happens if I add 2 Montana relay turns?"*).
+     - **Architecture Copilot:** Grounded Q&A assistant on the **Architecture** tab that answers engineering, security, and deployment questions from the handbook.
+   - **FastMCP Server (`R-MCP` — 16 typed MCP tools, `mcp-server/src/server.py`):** Exposes `optimize`, `reoptimize`, `validate`, `explain`, `move_stops`, `plan_relays`, `update_staffing`, `delay_impact`, `sensitivity_lcv`, `mark_paired_routes`, `compare`, etc. **The LLM never invents routes, costs, or compliance states** — every answer or what-if calls the deterministic solver/validator through MCP.
+
+5. **Supporting UI, State, Persistence & Export Tooling**
+   - **React 18 + TypeScript + Vite + React-Leaflet + Mermaid:** Interactive dispatcher workspace, live route/stop map, animated progress scene, self-driving **Guided Demo** engine, and interactive architecture diagrams.
+   - **Pandas + OpenPyXL + Pillow + ReportLab:** Shape-sniffing Excel order/schedule parsers on input, and formatted **Excel Dispatch Manifests** + printable **Driver Sheet PDFs** on output.
+   - **Azure Managed Redis (Hot Operational State) & Azure Cosmos DB (Optional Durable History):**
+     - **Redis** holds active routing sessions, async background job progress, and the 7-day Azure Maps truck matrix cache (falling back to in-memory locally when `REDIS_URL` is unset).
+     - **Cosmos DB** (`backend/src/persistence.py`, completely optional — automatic no-op when `COSMOS_ENDPOINT` is unset) provides durable NoSQL audit/history storage across restarts (`optimization_runs` + `plan_event` history mirror, `purchase_orders`, `sessions`, and `question_responses`) and backs two read-only MCP history tools (`list_purchase_orders`, `get_optimization_run`).
 
 ---
 
