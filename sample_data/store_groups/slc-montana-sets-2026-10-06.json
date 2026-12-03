@@ -1,0 +1,25 @@
+{
+  "policy_version": "slc-montana-sets-2026-10-06",
+  "status": "confirmed",
+  "source": "Acme Fleet Operations reference specification.",
+  "answer": "Acme Fleet Operations reference specification.",
+  "state": "MT",
+  "max_set_length_ft": 76,
+  "no_sets_of_40s": [
+    "2106",
+    "18",
+    "1646",
+    "4040",
+    "3269",
+    "19",
+    "33",
+    "28",
+    "15",
+    "4012",
+    "2013",
+    "832",
+    "39",
+    "4023"
+  ],
+  "staging_point_miles_off_freeway": 2
+}

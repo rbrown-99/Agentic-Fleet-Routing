@@ -1,0 +1,15 @@
+{
+  "type": "function",
+  "function": {
+    "name": "get_manifest_json",
+    "description": "Return the schema-versioned WMS / TMS ingest envelope for the current plan. Use this when the dispatcher asks 'can our WMS consume this?', 'give me the JSON for ingest', or 'what's the stable output contract?'. The same payload is downloadable at `/api/runs/{session_id}/manifest.json`. Shape: { schema_version: '1.1', session_id: '<sid>', generated_at: '<ISO-8601 UTC>', result: { ...full OptimizationResult... } }; a set of doubles carries pup_route_number and trailer_loads (lead and pup, each with its route number, stores and order lines). Downstream consumers should read `schema_version` and refuse to ingest an unexpected major version.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "session_id": {"type": "string"}
+      },
+      "required": ["session_id"]
+    }
+  },
+  "endpoint": {"method": "GET", "path": "/api/runs/{session_id}/manifest.json"}
+}

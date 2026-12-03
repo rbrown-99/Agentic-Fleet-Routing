@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "policy_version": "slc-store-pairs-2026-10-14",
+  "status": "confirmed",
+  "source": "Acme Fleet Operations reference specification.",
+  "rules": [
+    {
+      "id": "103-apart-from-126-182",
+      "kind": "apart",
+      "stores": [
+        "103"
+      ],
+      "not_with": [
+        "126",
+        "182"
+      ],
+      "label": "Store 103 and stores 126 and 182",
+      "cite": "Fleet operating policy",
+      "source": "Fleet operating policy"
+    },
+    {
+      "id": "199-with-3360-on-fresh",
+      "kind": "together",
+      "stores": [
+        "199",
+        "3360"
+      ],
+      "commodity": "fresh",
+      "label": "Store 199 with store 3360 on Fresh",
+      "cite": "Fleet operating policy",
+      "source": "Fleet operating policy"
+    },
+    {
+      "id": "130-alone",
+      "kind": "alone",
+      "stores": [
+        "130"
+      ],
+      "label": "Store 130 rides alone",
+      "cite": "Fleet operating policy",
+      "source": "Fleet operating policy"
+    }
+  ]
+}

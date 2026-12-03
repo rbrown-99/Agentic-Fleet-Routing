@@ -1,0 +1,46 @@
+name: agentic-fleet-routing-agent
+description: Dispatcher's copilot for cold-chain truck routing out of the Salt Lake City DC.
+model:
+  provider: azure_openai
+  # Deployment alias on fleet-foundry-account / project AgenticFleetRouting.
+  # prompts/system_prompt.md is the instruction source of truth. Run
+  # agent/sync_definition.py before publishing agent_definition.json.
+  # Backend reads AZURE_OPENAI_DEPLOYMENT at runtime — change there to swap.
+  deployment: gpt-6.1-terra
+  temperature: 0.2
+  max_output_tokens: 1500
+
+system_prompt: prompts/system_prompt.md
+
+grounding:
+  - grounding/trailer_specs.md
+  - grounding/road_restrictions.md
+  - grounding/routing_rules.md
+  - grounding/delivery_windows.md
+  - grounding/cold_chain_combos.md
+  - grounding/daily_staffing.md
+  - grounding/process_overview.md
+  - grounding/cost_and_consolidation.md
+  - grounding/relays_and_satellite_yards.md
+
+tools:
+  - tools/optimize.json
+  - tools/reoptimize.json
+  - tools/validate.json
+  - tools/explain.json
+  - tools/compare.json
+  - tools/parse.json
+  - tools/delay_impact.json
+  - tools/sensitivity_lcv.json
+  - tools/mark_paired_routes.json
+  - tools/plan_relays.json
+  - tools/move_stops.json
+  - tools/manifest_json.json
+  - tools/get_staffing.json
+  - tools/update_staffing.json
+  - tools/get_combo_eligible_stores.json
+
+# Backend base URL is read from the AGENT_BACKEND_URL env var when the tools execute.
+backend:
+  base_url_env: AGENT_BACKEND_URL
+  default: http://localhost:8000

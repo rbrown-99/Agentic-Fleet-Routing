@@ -1,0 +1,18 @@
+{
+  "type": "function",
+  "function": {
+    "name": "plan_relays",
+    "description": "Decompose lane-eligible SOLVED routes into true multi-leg driver relays (v1). Unlike `mark_paired_routes` (which just lifts the HOS cap on a single out-and-back), this rewrites a route into a line-haul leg SLC->meet point, a trailer exchange, then HOS-bounded satellite-yard delivery legs (plus an optional 3rd driver). Two SLC lanes: Boise Valley via Bliss, ID (Sundries yard) and Montana via Flying J, Idaho Falls (Butte, MT yard). Every loaded leg bills the fully-loaded CPM and each originating DC/yard earns the $40 yard pay. Use when the user asks about driver relays, trailer exchanges, the satellite yards, or getting a far Idaho/Montana load to retail inside HOS. ALWAYS relay back the result's `open_questions` to the user \u2014 v1 uses a drive-time HOS proxy and does NOT yet model precise HOS, the winter travel factor, or meet-point scheduling.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "session_id":     {"type": "string"},
+        "route_ids":      {"type": "array", "items": {"type": "string"}, "description": "Restrict to these routes (exact IDs or the 'R04' prefix). Listed routes relay even if they would fit a single driver."},
+        "force":          {"type": "boolean", "description": "Relay every lane-eligible route regardless of whether it busts the solo HOS cap."},
+        "solo_cap_hours": {"type": "number", "minimum": 0, "maximum": 24, "description": "Single-driver cap used to trigger + bound each leg (default: workbook max_driver_hours, 11h)."}
+      },
+      "required": ["session_id"]
+    }
+  },
+  "endpoint": {"method": "POST", "path": "/api/relay/{session_id}", "content_type": "application/json"}
+}

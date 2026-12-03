@@ -1,0 +1,404 @@
+{
+  "schema_version": "1.0",
+  "catalog_version": "2026-07-11.1",
+  "verified_on": "2026-07-11",
+  "disclaimer": "Planning baseline, not legal advice. Verify permits, current route restrictions, bridge postings, axle spacing, registered weight, equipment ratings, and local access before dispatch.",
+  "sources": {
+    "FED-HOS-395.3": {
+      "source_id": "FED-HOS-395.3",
+      "authority": "Electronic Code of Federal Regulations",
+      "title": "49 CFR 395.3 - Maximum driving time for property-carrying vehicles",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/subpart-A/section-395.3",
+      "accessed_on": "2026-07-11"
+    },
+    "FMCSA-HOS-SUMMARY": {
+      "source_id": "FMCSA-HOS-SUMMARY",
+      "authority": "Federal Motor Carrier Safety Administration",
+      "title": "Summary of Hours of Service Regulations",
+      "url": "https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations",
+      "accessed_on": "2026-07-11",
+      "published_on": "2022-03-28"
+    },
+    "FED-WEIGHT-658.17": {
+      "source_id": "FED-WEIGHT-658.17",
+      "authority": "Electronic Code of Federal Regulations",
+      "title": "23 CFR 658.17 - Weight",
+      "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658/section-658.17",
+      "accessed_on": "2026-07-11"
+    },
+    "FED-LENGTH-658.13": {
+      "source_id": "FED-LENGTH-658.13",
+      "authority": "Electronic Code of Federal Regulations",
+      "title": "23 CFR 658.13 - Length",
+      "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658/section-658.13",
+      "accessed_on": "2026-07-11"
+    },
+    "FHWA-STATE-COMPILATION": {
+      "source_id": "FHWA-STATE-COMPILATION",
+      "authority": "Federal Highway Administration",
+      "title": "Compilation of Existing State Truck Size and Weight Limit Laws",
+      "url": "https://ops.fhwa.dot.gov/freight/policy/rpt_congress/truck_sw_laws/index.htm",
+      "accessed_on": "2026-07-11",
+      "published_on": "2015-05-01",
+      "notes": "Historical cross-state reference; state profiles reflect laws generally current through 2014 and are not used alone as current hard rules."
+    },
+    "UT-DIMENSIONS": {
+      "source_id": "UT-DIMENSIONS",
+      "authority": "Utah Department of Transportation",
+      "title": "Legal Height, Width, and Length",
+      "url": "https://connect.udot.utah.gov/business/motor-carriers/size-weight-permitting/legal-height-width-length/",
+      "accessed_on": "2026-07-11"
+    },
+    "UT-HIGHWAY-RESTRICTIONS": {
+      "source_id": "UT-HIGHWAY-RESTRICTIONS",
+      "authority": "Utah Department of Transportation",
+      "title": "Highway Restrictions",
+      "url": "https://connect.udot.utah.gov/business/motor-carriers/size-weight-permitting/highway-restrictions-2/",
+      "accessed_on": "2026-07-11"
+    },
+    "UT-WEIGHT": {
+      "source_id": "UT-WEIGHT",
+      "authority": "Utah Department of Transportation",
+      "title": "Legal Weight Limitations, Axle and Tire Loads",
+      "url": "https://connect.udot.utah.gov/business/motor-carriers/size-weight-permitting/legal-weight-limitations-axle-and-tire-loads/",
+      "accessed_on": "2026-07-11"
+    },
+    "ID-CVS": {
+      "source_id": "ID-CVS",
+      "authority": "Idaho Transportation Department",
+      "title": "Commercial Vehicle Services",
+      "url": "https://itd.idaho.gov/dmv/commercial-vehicle-services/",
+      "accessed_on": "2026-07-11"
+    },
+    "ID-129K": {
+      "source_id": "ID-129K",
+      "authority": "Idaho Transportation Department",
+      "title": "129,000 Pound Route Questions and Answers",
+      "url": "https://itd.idaho.gov/wp-content/uploads/2021/01/129K_FAQs.pdf",
+      "accessed_on": "2026-07-11"
+    },
+    "MT-PERMITS": {
+      "source_id": "MT-PERMITS",
+      "authority": "Montana Department of Transportation",
+      "title": "Permits for Commercial Motor Carriers",
+      "url": "https://www.mdt.mt.gov/business/mcs/permits.aspx",
+      "accessed_on": "2026-07-11"
+    },
+    "MT-LIVE-RESTRICTIONS": {
+      "source_id": "MT-LIVE-RESTRICTIONS",
+      "authority": "Montana Department of Transportation",
+      "title": "Load and Speed Restrictions",
+      "url": "https://www.mdt.mt.gov/travinfo/restrictions.aspx",
+      "accessed_on": "2026-07-11"
+    },
+    "WY-OPERATIONS": {
+      "source_id": "WY-OPERATIONS",
+      "authority": "Wyoming Highway Patrol",
+      "title": "Trucking Operations Information",
+      "url": "https://whp.wyo.gov/commercial-carrier/trucking-operations-information",
+      "accessed_on": "2026-07-11"
+    },
+    "WY-MOUNTAIN-ROADS": {
+      "source_id": "WY-MOUNTAIN-ROADS",
+      "authority": "Wyoming Highway Patrol",
+      "title": "Mountain Road Information",
+      "url": "https://whp.wyo.gov/commercial-carrier/mountain-road-information",
+      "accessed_on": "2026-07-11"
+    },
+    "CO-PERMITS": {
+      "source_id": "CO-PERMITS",
+      "authority": "Colorado Department of Transportation",
+      "title": "Permitting Information",
+      "url": "https://freight.colorado.gov/permitting-information",
+      "accessed_on": "2026-07-11"
+    },
+    "NV-REGULATIONS": {
+      "source_id": "NV-REGULATIONS",
+      "authority": "Nevada Department of Transportation",
+      "title": "Current Statutes and Regulations",
+      "url": "https://www.dot.nv.gov/doing-business/commercial-vehicles/commercial-vehicle-permits/current-statutes-regulations",
+      "accessed_on": "2026-07-11"
+    },
+    "ND-LIVE-RESTRICTIONS": {
+      "source_id": "ND-LIVE-RESTRICTIONS",
+      "authority": "North Dakota Department of Transportation",
+      "title": "North Dakota Load Restrictions",
+      "url": "https://www.dot.nd.gov/driver/commercial/north-dakota-load-restrictions",
+      "accessed_on": "2026-07-11"
+    },
+    "OR-DIMENSIONS": {
+      "source_id": "OR-DIMENSIONS",
+      "authority": "Oregon Department of Transportation",
+      "title": "Legal Vehicle Dimensions",
+      "url": "https://www.oregon.gov/odot/MCT/Pages/Legal-Vehicle-Dimensions.aspx",
+      "accessed_on": "2026-07-11"
+    },
+    "OR-PERMITTABLE": {
+      "source_id": "OR-PERMITTABLE",
+      "authority": "Oregon Department of Transportation",
+      "title": "Permittable Vehicle Dimensions and Weight Tables",
+      "url": "https://www.oregon.gov/odot/mct/pages/permittable-vehicle-dimensions-weight-tables.aspx",
+      "accessed_on": "2026-07-11"
+    }
+  },
+  "federal_hos": {
+    "property_driver_off_duty_hours": 10,
+    "property_driver_driving_limit_hours": 11,
+    "property_driver_on_duty_window_hours": 14,
+    "break_after_driving_hours": 8,
+    "break_duration_minutes": 30,
+    "cycle_7_day_hours": 60,
+    "cycle_8_day_hours": 70,
+    "restart_hours": 34,
+    "sleeper_split_minimum_hours": [7, 2],
+    "sleeper_split_total_hours": 10,
+    "adverse_condition_extension_hours": 2,
+    "short_haul_radius_air_miles": 150,
+    "source_ids": ["FED-HOS-395.3", "FMCSA-HOS-SUMMARY"]
+  },
+  "federal_size_weight": {
+    "interstate_max_gross_weight_lbs": 80000,
+    "interstate_max_single_axle_lbs": 20000,
+    "interstate_max_tandem_axle_lbs": 34000,
+    "national_network_width_ft": 8.5,
+    "national_network_min_single_semitrailer_ft": 48,
+    "national_network_min_twin_trailer_ft": 28,
+    "bridge_formula_required": true,
+    "federal_height_limit_ft": null,
+    "source_ids": ["FED-WEIGHT-658.17", "FED-LENGTH-658.13"]
+  },
+  "jurisdictions": {
+    "UT": {
+      "jurisdiction": "UT",
+      "rules": [
+        {
+          "rule_id": "UT-LEGAL-HEIGHT",
+          "category": "DIMENSION",
+          "enforcement": "PERMIT_REQUIRED",
+          "trigger": "ALWAYS",
+          "vehicle_shapes": ["ALL"],
+          "max_height_ft": 14,
+          "requires_permit": true,
+          "description": "Vehicles over 14 feet require special permitting.",
+          "source_ids": ["UT-DIMENSIONS"]
+        },
+        {
+          "rule_id": "UT-LEGAL-WIDTH",
+          "category": "DIMENSION",
+          "enforcement": "PERMIT_REQUIRED",
+          "trigger": "ALWAYS",
+          "vehicle_shapes": ["ALL"],
+          "max_width_ft": 8.5,
+          "requires_permit": true,
+          "description": "Vehicles over 8 feet 6 inches require special permitting.",
+          "source_ids": ["UT-DIMENSIONS"]
+        },
+        {
+          "rule_id": "UT-DOUBLE-CARGO-LENGTH",
+          "category": "DIMENSION",
+          "enforcement": "PERMIT_REQUIRED",
+          "trigger": "COMBINED_TRAILER_LENGTH_EXCEEDS",
+          "vehicle_shapes": ["DOUBLE", "LCV"],
+          "max_combined_trailer_length_ft": 61,
+          "requires_permit": true,
+          "description": "A tractor and two trailers may have up to 61 feet combined cargo-carrying trailer length without a special permit.",
+          "source_ids": ["UT-DIMENSIONS"]
+        }
+      ],
+      "live_checks": [
+        {
+          "check_id": "UT-SECONDARY-HIGHWAY-CHECK",
+          "description": "Check secondary-highway, construction, weather, curfew, lane, and holiday restrictions for the planned path.",
+          "url": "https://connect.udot.utah.gov/business/motor-carriers/size-weight-permitting/highway-restrictions-2/",
+          "source_ids": ["UT-HIGHWAY-RESTRICTIONS"]
+        },
+        {
+          "check_id": "UT-BRIDGE-FORMULA-CHECK",
+          "description": "Validate axle spacing, axle/tire loads, registered weight, and bridge-formula capacity.",
+          "url": "https://connect.udot.utah.gov/business/motor-carriers/size-weight-permitting/legal-weight-limitations-axle-and-tire-loads/",
+          "source_ids": ["UT-WEIGHT"]
+        }
+      ],
+      "notes": []
+    },
+    "ID": {
+      "jurisdiction": "ID",
+      "rules": [],
+      "live_checks": [
+        {
+          "check_id": "ID-PERMIT-ROUTE-CHECK",
+          "description": "Verify special permits and designated-route eligibility; higher-weight operations are route-specific.",
+          "url": "https://itd.idaho.gov/dmv/commercial-vehicle-services/",
+          "source_ids": ["ID-CVS", "ID-129K"]
+        }
+      ],
+      "notes": ["Do not infer authorization for a trailer/weight combination from a statewide maximum; verify the designated route and permit class."]
+    },
+    "MT": {
+      "jurisdiction": "MT",
+      "rules": [],
+      "live_checks": [
+        {
+          "check_id": "MT-PERMIT-CHECK",
+          "description": "A permit is required when legal width, length, height, or weight is exceeded.",
+          "url": "https://www.mdt.mt.gov/business/mcs/permits.aspx",
+          "source_ids": ["MT-PERMITS"]
+        },
+        {
+          "check_id": "MT-LIVE-LOAD-CHECK",
+          "description": "Check live construction, bridge, load, and speed restrictions; overweight permits are not issued on restricted highways.",
+          "url": "https://www.mdt.mt.gov/travinfo/restrictions.aspx",
+          "source_ids": ["MT-LIVE-RESTRICTIONS"]
+        }
+      ],
+      "notes": ["Acme payload and LCV rules from the uploaded customer workbook remain the operational overlay."]
+    },
+    "WY": {
+      "jurisdiction": "WY",
+      "rules": [
+        {
+          "rule_id": "WY22-TETON-WEIGHT",
+          "category": "WEIGHT",
+          "enforcement": "HARD",
+          "trigger": "ROAD_SEGMENT",
+          "vehicle_shapes": ["ALL"],
+          "max_gross_weight_lbs": 60000,
+          "road_ids": ["WY-22"],
+          "description": "WY 22 between Wilson and the Idaho state line has a 60,000 pound maximum weight at all times.",
+          "source_ids": ["WY-MOUNTAIN-ROADS"]
+        },
+        {
+          "rule_id": "WY22-TETON-WINTER-TRAILER",
+          "category": "SEASONAL",
+          "enforcement": "HARD",
+          "trigger": "ROAD_SEGMENT",
+          "vehicle_shapes": ["ALL"],
+          "road_ids": ["WY-22"],
+          "seasonal_start": "11-15",
+          "seasonal_end": "04-01",
+          "description": "No trailers of any kind are allowed on Teton Pass between November 15 and April 1.",
+          "source_ids": ["WY-MOUNTAIN-ROADS"]
+        }
+      ],
+      "live_checks": [
+        {
+          "check_id": "WY-ROAD-CONDITION-CHECK",
+          "description": "Check current closures, wind, chain, and mountain-road restrictions for the planned path.",
+          "url": "https://www.wyoroad.info/",
+          "source_ids": ["WY-MOUNTAIN-ROADS"]
+        }
+      ],
+      "notes": ["Interstate operations remain subject to federal motor-carrier rules; do not substitute Wyoming intrastate carrier thresholds for HOS rules."]
+    },
+    "CO": {
+      "jurisdiction": "CO",
+      "rules": [
+        {
+          "rule_id": "CO-LVC-PERMIT",
+          "category": "PERMIT",
+          "enforcement": "PERMIT_REQUIRED",
+          "trigger": "DOUBLE_COMBINATION",
+          "vehicle_shapes": ["DOUBLE", "LCV"],
+          "network_scope": "DESIGNATED_LVC_ROUTES_AND_TERMINALS_WITHIN_10_MILES",
+          "max_gross_weight_lbs": 80000,
+          "requires_permit": true,
+          "description": "Colorado LVC operation requires an LVC permit, a designated LVC route, and a qualifying terminal within 10 miles; a separate overweight permit is required above 80,000 pounds.",
+          "source_ids": ["CO-PERMITS"]
+        }
+      ],
+      "live_checks": [
+        {
+          "check_id": "CO-LVC-CURFEW-CHECK",
+          "description": "Check designated LVC routes, terminal access, holiday restrictions, and the current LVC curfew map.",
+          "url": "https://freight.colorado.gov/permitting-information",
+          "source_ids": ["CO-PERMITS"]
+        }
+      ],
+      "notes": []
+    },
+    "NV": {
+      "jurisdiction": "NV",
+      "rules": [],
+      "live_checks": [
+        {
+          "check_id": "NV-STATUTE-PERMIT-CHECK",
+          "description": "Verify current NRS/NAC 484D dimensions, weights, permit class, route, escort, and holiday restrictions.",
+          "url": "https://www.dot.nv.gov/doing-business/commercial-vehicles/commercial-vehicle-permits/current-statutes-regulations",
+          "source_ids": ["NV-REGULATIONS"]
+        }
+      ],
+      "notes": ["The NDOT page links current statutes and regulations; numeric limits are not duplicated here without a structured current source."]
+    },
+    "ND": {
+      "jurisdiction": "ND",
+      "rules": [],
+      "live_checks": [
+        {
+          "check_id": "ND-SPRING-LOAD-CHECK",
+          "description": "Check the current legal-limit map, spring load restriction order, axle-group limits, and permit movement maps.",
+          "url": "https://www.dot.nd.gov/driver/commercial/north-dakota-load-restrictions",
+          "source_ids": ["ND-LIVE-RESTRICTIONS"]
+        }
+      ],
+      "notes": []
+    },
+    "OR": {
+      "jurisdiction": "OR",
+      "rules": [
+        {
+          "rule_id": "OR-LEGAL-GROSS",
+          "category": "WEIGHT",
+          "enforcement": "HARD",
+          "trigger": "GROSS_WEIGHT_EXCEEDS",
+          "vehicle_shapes": ["ALL"],
+          "max_gross_weight_lbs": 80000,
+          "description": "Oregon legal no-permit gross weight is 80,000 pounds, subject to tire, axle, group-axle, and wheelbase limits.",
+          "source_ids": ["OR-DIMENSIONS"]
+        },
+        {
+          "rule_id": "OR-LEGAL-AXLES",
+          "category": "WEIGHT",
+          "enforcement": "HARD",
+          "trigger": "ALWAYS",
+          "vehicle_shapes": ["ALL"],
+          "max_single_axle_lbs": 20000,
+          "max_tandem_axle_lbs": 34000,
+          "description": "No-permit axle limits are the lowest of tire rating/width, 20,000 pounds single, 34,000 pounds tandem, group-axle table, and gross limit.",
+          "source_ids": ["OR-DIMENSIONS"]
+        },
+        {
+          "rule_id": "OR-LEGAL-DIMENSIONS",
+          "category": "DIMENSION",
+          "enforcement": "PERMIT_REQUIRED",
+          "trigger": "ALWAYS",
+          "vehicle_shapes": ["ALL"],
+          "max_height_ft": 14,
+          "max_width_ft": 8.5,
+          "requires_permit": true,
+          "description": "Oregon legal no-permit dimensions include 14 feet height and 8 feet 6 inches width.",
+          "source_ids": ["OR-DIMENSIONS"]
+        },
+        {
+          "rule_id": "OR-EXTENDED-WEIGHT-PERMIT",
+          "category": "PERMIT",
+          "enforcement": "PERMIT_REQUIRED",
+          "trigger": "GROSS_WEIGHT_EXCEEDS",
+          "vehicle_shapes": ["ALL"],
+          "max_gross_weight_lbs": 105500,
+          "requires_permit": true,
+          "description": "Extended weight for divisible loads can reach 105,500 pounds only with legal axle weights, a permit, and an approved route.",
+          "source_ids": ["OR-PERMITTABLE"]
+        }
+      ],
+      "live_checks": [
+        {
+          "check_id": "OR-ROUTE-BRIDGE-CHECK",
+          "description": "Check Oregon route maps, bridge restrictions, axle spacing, tire limits, and permit conditions.",
+          "url": "https://www.oregon.gov/odot/MCT/Pages/Oregon-Route-Maps.aspx",
+          "source_ids": ["OR-DIMENSIONS", "OR-PERMITTABLE"]
+        }
+      ],
+      "notes": []
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "policy_version": "slc-butte-corridors-2026-10-09",
+  "status": "confirmed",
+  "source": "Acme Fleet Operations reference specification.",
+  "basis": "Acme Fleet Operations reference specification.",
+  "hub": "Butte",
+  "corridors": {
+    "I-90 West": [
+      "4022",
+      "1158",
+      "1010",
+      "20",
+      "24",
+      "43",
+      "3269",
+      "4040",
+      "1646",
+      "18",
+      "2106"
+    ],
+    "I-15 North": [
+      "1486",
+      "3004",
+      "4008",
+      "35",
+      "37",
+      "614",
+      "33"
+    ],
+    "I-90 East": [
+      "6",
+      "2999",
+      "9",
+      "42",
+      "19",
+      "38",
+      "47",
+      "630",
+      "1227",
+      "3367",
+      "4025",
+      "4041",
+      "3447"
+    ],
+    "Butte": [
+      "259",
+      "3279",
+      "1581"
+    ]
+  },
+  "apart": [
+    {
+      "stores": [
+        "19"
+      ],
+      "not_with": [
+        "38",
+        "47",
+        "630",
+        "1227",
+        "3367",
+        "4025",
+        "4041",
+        "3447"
+      ],
+      "may_share": [
+        "9",
+        "2999",
+        "6",
+        "42"
+      ],
+      "label": "Lewistown (19) and Billings",
+      "source": "Fleet operating policy"
+    }
+  ],
+  "off_interstate_roads": {
+    "source": "Fleet operating policy",
+    "US-93": [
+      "4040",
+      "3269",
+      "1646",
+      "18",
+      "2106"
+    ],
+    "US-191": [
+      "19"
+    ]
+  },
+  "wyoming_billings": {
+    "status": "provisional",
+    "billings_stores": [
+      "38",
+      "47",
+      "630",
+      "1227",
+      "3367",
+      "4025",
+      "4041",
+      "3447"
+    ],
+    "source": "Legacy Router October 5 Fresh plan (Routed Order Summary, batch 116913) ran Lander and Cody with Billings store 1227 on one 53' (route 3518). Acme has not confirmed it as a standard pairing yet (SLC-R41)."
+  }
+}

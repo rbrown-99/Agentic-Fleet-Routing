@@ -1,0 +1,45 @@
+# Web framework. fastapi >=0.116 needed for pydantic >=2.11 compat (mcp>=1.27
+# transitively requires pydantic>=2.11, see Agent Framework block below).
+fastapi==0.119.0
+uvicorn[standard]==0.32.0
+# pydantic 2.11+ is required by mcp>=1.27. Pinned to a known-good minor that
+# matches the local dev env used to validate the new agent path.
+pydantic==2.11.10
+pydantic-settings==2.6.0
+pandas==2.2.3
+# IANA time zones for zoneinfo: the Activity tab's weeks are Mountain Time. pandas already pulls this in; it is named
+# here because the code imports zoneinfo directly, and the slim image has no system time zone database to fall back on.
+tzdata>=2024.1
+openpyxl==3.1.5
+# Pillow is required by openpyxl to embed bitmap images via
+# ``Worksheet.add_image`` — used by ``export.route_map`` to drop an Azure
+# Maps Static Image preview into driver-schedule and manifest workbooks.
+pillow==11.0.0
+httpx==0.28.1
+ortools==9.11.4210
+python-multipart==0.0.12
+python-dotenv==1.0.1
+azure-cosmos==4.7.0
+azure-identity==1.19.0
+# Blob Storage for screenshots/documents attached to Questions-tab answers.
+azure-storage-blob==12.29.0
+# Request, dependency, exception, and log correlation in Application Insights.
+azure-monitor-opentelemetry>=1.8.0,<2.0.0
+# Session store backend when REDIS_URL is set (shared across Container Apps
+# replicas). Optional at runtime — the store falls back to in-memory without it.
+redis==5.2.1
+# Microsoft Agent Framework drives the /api/mcp/chat agent path.
+#   - agent-framework-core: agent runtime + middleware + function-tool plumbing
+#   - agent-framework-openai: OpenAIChatClient (works for Azure OpenAI via
+#                             credential= or api_key= + azure_endpoint=)
+#   - mcp: Streamable-HTTP MCP transport used by MCPStreamableHTTPTool
+# The regex fallback in mcp_chat.py keeps working without these; they are
+# required only when MCP_CHAT_MODE != 'regex'.
+agent-framework-core==1.5.0
+agent-framework-openai==1.5.0
+mcp>=1.27.0
+# aiohttp is required by MCPStreamableHTTPTool's streamable-HTTP transport
+# but is not pulled in transitively by mcp on a clean install. Pinning to
+# a known-good version that matches the local dev env.
+aiohttp==3.13.5
+reportlab==4.4.4

@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.venv/
+venv/
+.env
+.env.local
+.env.*.local
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.vite/
+tsconfig.tsbuildinfo
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Azure / Local caches
+.azure/
+*.zip
+**/.matrix_cache/
+**/.question_responses*
+**/build*.log
+**/smoke_*.txt
+**/probe_*.txt
+/health.json
+/response.json
+/run.json
+/runs.json

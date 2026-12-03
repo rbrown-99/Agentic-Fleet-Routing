@@ -1,0 +1,85 @@
+{
+  "policy_version": "slc-montana-staging-2026-10-09",
+  "status": "confirmed",
+  "source": "Acme Fleet Operations reference specification.",
+  "answer": "Acme Fleet Operations reference specification.",
+  "minutes_per_break": 20,
+  "breaks_per_staging": 3,
+  "applies_to": "Each time a set of 40s breaks at a staging point to deliver Montana stores. The three breaks are charged once for the stores of one town that the set delivers in a row, as the pilot reads 'once deliveries are finished'; Acme has not yet said whether stores in one town share the breaks or a store on the interstate skips them.",
+  "towns_status": "provisional",
+  "towns_source": "Pilot team's map of the Montana relay stores, the picture shown with . Stores of one town are served from one staging point. Acme has not confirmed the grouping.",
+  "towns": {
+    "Anaconda": [
+      "4022"
+    ],
+    "Deer Lodge": [
+      "1158"
+    ],
+    "Missoula": [
+      "20",
+      "24",
+      "43",
+      "1010"
+    ],
+    "Hamilton": [
+      "3269",
+      "4040"
+    ],
+    "Polson": [
+      "1646"
+    ],
+    "Kalispell": [
+      "18"
+    ],
+    "Whitefish": [
+      "2106"
+    ],
+    "Helena": [
+      "1486",
+      "3004",
+      "4008"
+    ],
+    "Great Falls": [
+      "35",
+      "37"
+    ],
+    "Shelby": [
+      "614"
+    ],
+    "Cut Bank": [
+      "33"
+    ],
+    "Bozeman": [
+      "6",
+      "2999"
+    ],
+    "Belgrade": [
+      "9"
+    ],
+    "Livingston": [
+      "42"
+    ],
+    "Billings": [
+      "38",
+      "47",
+      "630",
+      "1227",
+      "3367",
+      "4025",
+      "4041"
+    ],
+    "Laurel": [
+      "3447"
+    ],
+    "Lewistown": [
+      "19"
+    ],
+    "Dillon": [
+      "1581"
+    ],
+    "Butte": [
+      "259",
+      "3279"
+    ]
+  }
+}

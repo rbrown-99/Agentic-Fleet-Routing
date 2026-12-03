@@ -1,0 +1,29 @@
+{
+  "type": "function",
+  "function": {
+    "name": "move_stops",
+    "description": "Deterministic manual route edits WITHOUT re-solving the VRP. Supports moving a whole stop, coalescing split-store pieces onto one truck, moving a portion of a stop (selected order_ids or split_cube / split_weight_lbs), moving multiple/all stops onto another route, spinning off onto a new route (to_route_id='__new__'), swapping a route's trailer equipment (set_trailer_config), recording warehouse over-cube approval (acknowledge_over_cube_reason), and undo/reset.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "session_id":                   {"type": "string"},
+        "stop_location_code":           {"type": "string", "description": "Single store code on from_route_id."},
+        "stop_location_codes":          {"type": "array", "items": {"type": "string"}, "description": "Multiple store codes on from_route_id to move together."},
+        "move_all_stops":               {"type": "boolean", "description": "Move every stop on from_route_id onto to_route_id."},
+        "from_route_id":                {"type": "string", "description": "Source route_id, route_number, or R## prefix."},
+        "to_route_id":                  {"type": "string", "description": "Destination route_id, route_number, R## prefix, or '__new__' to spin off onto a new truck."},
+        "target_index":                 {"type": "integer", "minimum": 0, "description": "Optional 0-based insert position on destination route."},
+        "order_ids":                    {"type": "array", "items": {"type": "string"}, "description": "Optional subset of order_ids at stop_location_code to move while leaving the rest on from_route_id."},
+        "split_cube":                   {"type": "number", "description": "Optional partial cube amount to move from stop_location_code."},
+        "split_weight_lbs":             {"type": "number", "description": "Optional partial weight (lb) to move from stop_location_code."},
+        "new_trailer_config":           {"type": "string", "description": "Trailer config when to_route_id='__new__' (e.g. \"53'\" or \"48+28\")."},
+        "acknowledge_over_cube_reason": {"type": "string", "description": "Optional warehouse approval reason if the move pushes the destination route over its cube cap."},
+        "set_trailer_config":           {"type": "string", "description": "Swap from_route_id onto this trailer config without moving stops."},
+        "undo":                         {"type": "boolean", "description": "Undo the most recent manual edit in this session."},
+        "reset_to_engine_solve":        {"type": "boolean", "description": "Restore the clean initial engine solve."}
+      },
+      "required": ["session_id"]
+    }
+  },
+  "endpoint": {"method": "POST", "path": "/api/move-stops/{session_id}", "content_type": "application/json"}
+}

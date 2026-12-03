@@ -1,0 +1,875 @@
+{
+  "schema_version": 1,
+  "resource_version": "slc-best-case-2026-09-30",
+  "dc": "slc",
+  "source_file": "Acme_Driver_Resources_Schedule.xlsx",
+  "source_sha256": "dad5b8a354bedc6c749ea07bd65bd3ffab6f6d71eb4abb421bf9fe801c6091cf",
+  "received_on": "2026-09-30",
+  "received_from": "Acme Mountain West Fleet Operations",
+  "description": "Driver resources by delivery day and commodity if all drivers were available. Counts only; used as the starting relay turns and direct-doubles drivers when best-case staffing is on.",
+  "interpretation": [
+    "Each tab represents a routing day and holds the next delivery wave's best-case driver counts.",
+    "Relay rows define Boise Valley (Sundries) and Montana (Butte) relay turn capacity.",
+    "DSD rows define area-qualified direct-doubles drivers by regional corridor.",
+    "Local drivers serve Salt Lake Valley stores without an LCV area cap."
+  ],
+  "adjustments": [
+    {
+      "day": "thu",
+      "commodity": "grocery",
+      "area": "Elko",
+      "count": 1,
+      "question": "SLC-R07",
+      "received_on": "2026-11-10",
+      "reason": "Standard 1 Elko direct-doubles driver active on Thursday Grocery."
+    }
+  ],
+  "days": {
+    "mon": {
+      "sheet": "Sunday Routing",
+      "routing_day": "sun",
+      "fresh": {
+        "block_title": "Sunday Fresh",
+        "relay_turns": {
+          "Boise Valley": 7,
+          "Montana": 7
+        },
+        "direct_doubles_drivers": {
+          "Eastern Idaho": 1,
+          "Elko": 1,
+          "Highline": 2,
+          "Jackson": 1,
+          "Wyoming": 2
+        },
+        "unmapped_drivers": {},
+        "rows": [
+          {
+            "load_type": "Relay",
+            "label": "Boise Relays",
+            "doubles": 7
+          },
+          {
+            "load_type": "Relay",
+            "label": "Montana Relays",
+            "doubles": 7
+          },
+          {
+            "load_type": "DSD",
+            "label": "Wyoming",
+            "doubles": 3
+          },
+          {
+            "load_type": "DSD",
+            "label": "East Idaho",
+            "doubles": 1
+          },
+          {
+            "load_type": "DSD",
+            "label": "Highline",
+            "doubles": 2
+          },
+          {
+            "load_type": "DSD",
+            "label": "Elko",
+            "doubles": 1
+          }
+        ]
+      },
+      "frozen": {
+        "block_title": "Monday Frozen",
+        "relay_turns": {
+          "Boise Valley": 2,
+          "Montana": 1
+        },
+        "direct_doubles_drivers": {
+          "Highline": 1
+        },
+        "unmapped_drivers": {},
+        "rows": [
+          {
+            "load_type": "Relay",
+            "label": "Montana Relay",
+            "doubles": 1
+          },
+          {
+            "load_type": "DSD",
+            "label": "Highline Stores",
+            "doubles": 1
+          },
+          {
+            "load_type": "Relay",
+            "label": "Boise Relay",
+            "doubles": 2
+          }
+        ],
+        "combo_stores_listed": [
+          "3360",
+          "183",
+          "159",
+          "19",
+          "3435",
+          "1708",
+          "145",
+          "155",
+          "2061",
+          "1509",
+          "138",
+          "2761",
+          "3197",
+          "3174",
+          "3342",
+          "339",
+          "171"
+        ]
+      },
+      "grocery": {
+        "block_title": "Monday Grocery",
+        "relay_turns": {
+          "Boise Valley": 5,
+          "Montana": 6
+        },
+        "direct_doubles_drivers": {
+          "Eastern Idaho": 2,
+          "Elko": 1,
+          "Highline": 2,
+          "Jackson": 1,
+          "Wyoming": 2
+        },
+        "unmapped_drivers": {},
+        "rows": [
+          {
+            "load_type": "Relay",
+            "label": "Boise",
+            "doubles": 5
+          },
+          {
+            "load_type": "Relay",
+            "label": "Montana Relays",
+            "doubles": 6
+          },
+          {
+            "load_type": "DSD",
+            "label": "Wyoming",
+            "doubles": 3
+          },
+          {
+            "load_type": "DSD",
+            "label": "Highline",
+            "doubles": 2
+          },
+          {
+            "load_type": "DSD",
+            "label": "East Idaho",
+            "doubles": 2
+          },
+          {
+            "load_type": "DSD",
+            "label": "Elko",
+            "doubles": 1
+          }
+        ]
+      }
+    },
+    "tue": {
+      "sheet": "Monday Routing",
+      "routing_day": "mon",
+      "fresh": {
+        "block_title": "Monday Fresh",
+        "relay_turns": {
+          "Boise Valley": 7,
+          "Montana": 6
+        },
+        "direct_doubles_drivers": {
+          "Elko": 1,
+          "Grand Junction": 1,
+          "Jackson": 1,
+          "Montana": 1,
+          "Montrose": 1,
+          "Wyoming": 1
+        },
+        "unmapped_drivers": {},
+        "rows": [
+          {
+            "load_type": "Relay",
+            "label": "Boise Relays",
+            "doubles": 7
+          },
+          {
+            "load_type": "Relay",
+            "label": "Montana Relays",
+            "doubles": 6
+          },
+          {
+            "load_type": "DSD",
+            "label": "Montana",
+            "doubles": 1
+          },
+          {
+            "load_type": "DSD",
+            "label": "Wyoming",
+            "doubles": 2
+          },
+          {
+            "load_type": "DSD",
+            "label": "Colorado",
+            "doubles": 2
+          },
+          {
+            "load_type": "DSD",
+            "label": "Elko",
+            "doubles": 1
+          }
+        ]
+      },
+      "frozen": {
+        "block_title": "Tuesday Frozen",
+        "relay_turns": {
+          "Boise Valley": 2,
+          "Montana": 1
+        },
+        "direct_doubles_drivers": {
+          "Montana": 1
+        },
+        "unmapped_drivers": {},
+        "rows": [
+          {
+            "load_type": "Relay",
+            "label": "Montana Relay",
+            "doubles": 1
+          },
+          {
+            "load_type": "DSD",
+            "label": "Montana",
+            "doubles": 1
+          },
+          {
+            "load_type": "Relay",
+            "label": "Boise Relay",
+            "doubles": 2
+          }
+        ],
+        "combo_stores_listed": [
+          "3360",
+          "3269",
+          "2625",
+          "130",
+          "3194",
+          "33",
+          "1533",
+          "1708",
+          "18",
+          "614",
+          "1863",
+          "1509",
+          "2106",
+          "19",
+          "1131",
+          "3197",
+          "4040",
+          "897",
+          "155",
+          "339"
+        ]
+      },
+      "grocery": {
+        "block_title": "Tuesday Grocery",
+        "relay_turns": {
+          "Boise Valley": 5,
+          "Montana": 6
+        },
+        "direct_doubles_drivers": {
+          "Elko": 1,
+          "Grand Junction": 1,
+          "Montrose": 1,
+          "Wyoming": 1
+        },
+        "unmapped_drivers": {},
+        "rows": [
+          {
+            "load_type": "Relay",
+            "label": "Montana Relays",
+            "doubles": 6
+          },
+          {
+            "load_type": "DSD",
+            "label": "Wyoming",
+            "doubles": 1
+          },
+          {
+            "load_type": "Relay",
+            "label": "Boise Relays",
+            "doubles": 5
+          },
+          {
+            "load_type": "DSD",
+            "label": "Colorado",
+            "doubles": 2
+          },
+          {
+            "load_type": "DSD",
+            "label": "Elko",
+            "doubles": 1
+          }
+        ]
+      }
+    },
+    "wed": {
+      "sheet": "Tuesday Routing",
+      "routing_day": "tue",
+      "fresh": {
+        "block_title": "Tuesday Fresh",
+        "relay_turns": {
+          "Boise Valley": 6,
+          "Montana": 4
+        },
+        "direct_doubles_drivers": {
+          "Boise": 1,
+          "Eastern Idaho": 2,
+          "Highline": 2,
+          "Jackson": 1,
+          "Wyoming": 1
+        },
+        "unmapped_drivers": {},
+        "rows": [
+          {
+            "load_type": "Relay",
+            "label": "Boise Relays",
+            "doubles": 6
+          },
+          {
+            "load_type": "DSD",
+            "label": "Boise",
+            "doubles": 1
+          },
+          {
+            "load_type": "Relay",
+            "label": "Montana Relays",
+            "doubles": 4
+          },
+          {
+            "load_type": "DSD",
+            "label": "Wyoming",
+            "doubles": 2
+          },
+          {
+            "load_type": "DSD",
+            "label": "East Idaho",
+            "doubles": 2
+          },
+          {
+            "load_type": "DSD",
+            "label": "Highline",
+            "doubles": 2
+          }
+        ]
+      },
+      "frozen": {
+        "block_title": "Wednesday Frozen",
+        "relay_turns": {
+          "Boise Valley": 1,
+          "Montana": 1
+        },
+        "direct_doubles_drivers": {},
+        "unmapped_drivers": {},
+        "rows": [
+          {
+            "load_type": "Relay",
+            "label": "Montana Relays",
+            "doubles": 1
+          },
+          {
+            "load_type": "Relay",
+            "label": "Boise Relay",
+            "doubles": 1
+          }
+        ],
+        "combo_stores_listed": [
+          "15",
+          "28",
+          "3433",
+          "4023",
+          "19",
+          "183",
+          "159",
+          "145",
+          "138",
+          "3174",
+          "171",
+          "2061",
+          "2761",
+          "3342"
+        ]
+      },
+      "grocery": {
+        "block_title": "Wednesday Grocery",
+        "relay_turns": {
+          "Boise Valley": 3,
+          "Montana": 5
+        },
+        "direct_doubles_drivers": {
+          "Eastern Idaho": 2,
+          "Highline": 2,
+          "Jackson": 1,
+          "Wyoming": 2
+        },
+        "unmapped_drivers": {},
+        "rows": [
+          {
+            "load_type": "Relay",
+            "label": "Montana Relays",
+            "doubles": 5
+          },
+          {
+            "load_type": "DSD",
+            "label": "Wyoming",
+            "doubles": 3
+          },
+          {
+            "load_type": "Relay",
+            "label": "Boise Relays",
+            "doubles": 3
+          },
+          {
+            "load_type": "DSD",
+            "label": "Highline",
+            "doubles": 2
+          },
+          {
+            "load_type": "DSD",
+            "label": "East Idaho",
+            "doubles": 2
+          }
+        ]
+      }
+    },
+    "thu": {
+      "sheet": "Wednesday Routing",
+      "routing_day": "wed",
+      "fresh": {
+        "block_title": "Wednesday Fresh",
+        "relay_turns": {
+          "Boise Valley": 6,
+          "Montana": 6
+        },
+        "direct_doubles_drivers": {
+          "Elko": 1,
+          "Grand Junction": 1,
+          "Montana": 1,
+          "Montrose": 1,
+          "Wyoming": 1
+        },
+        "unmapped_drivers": {},
+        "rows": [
+          {
+            "load_type": "Relay",
+            "label": "Boise Relays",
+            "doubles": 6
+          },
+          {
+            "load_type": "Relay",
+            "label": "Montana Relays",
+            "doubles": 6
+          },
+          {
+            "load_type": "DSD",
+            "label": "Montana",
+            "doubles": 1
+          },
+          {
+            "load_type": "DSD",
+            "label": "Wyoming",
+            "doubles": 1
+          },
+          {
+            "load_type": "DSD",
+            "label": "Colorado",
+            "doubles": 2
+          },
+          {
+            "load_type": "DSD",
+            "label": "Elko",
+            "doubles": 1
+          }
+        ]
+      },
+      "frozen": {
+        "block_title": "Thursday Frozen",
+        "relay_turns": {
+          "Boise Valley": 2,
+          "Montana": 1
+        },
+        "direct_doubles_drivers": {
+          "Montana": 1
+        },
+        "unmapped_drivers": {},
+        "rows": [
+          {
+            "load_type": "Relay",
+            "label": "Montana Relay",
+            "doubles": 1
+          },
+          {
+            "load_type": "DSD",
+            "label": "Montana",
+            "doubles": 1
+          },
+          {
+            "load_type": "Relay",
+            "label": "Boise Relay",
+            "doubles": 2
+          }
+        ],
+        "combo_stores_listed": [
+          "3360",
+          "3269",
+          "2625",
+          "130",
+          "3194",
+          "33",
+          "1533",
+          "1708",
+          "18",
+          "614",
+          "3197",
+          "1509",
+          "2106",
+          "19",
+          "339",
+          "4040",
+          "897",
+          "155"
+        ]
+      },
+      "grocery": {
+        "block_title": "Thursday Grocery",
+        "relay_turns": {
+          "Boise Valley": 5,
+          "Montana": 6
+        },
+        "direct_doubles_drivers": {
+          "Elko": 1,
+          "Grand Junction": 1,
+          "Montrose": 1
+        },
+        "unmapped_drivers": {
+          "Local": 3
+        },
+        "rows": [
+          {
+            "load_type": "Relay",
+            "label": "Boise Relays",
+            "doubles": 5
+          },
+          {
+            "load_type": "Relay",
+            "label": "Montana Relays",
+            "doubles": 6
+          },
+          {
+            "load_type": "DSD",
+            "label": "Colorado",
+            "doubles": 2
+          },
+          {
+            "load_type": "DSD",
+            "label": "Local",
+            "doubles": 3
+          }
+        ],
+        "notes": [
+          "1 Elko driver is restored on Thursday Grocery: the September 30 workbook has no Elko row there, the September 25 one listed 1, and Acme said in fleet operating policy that the driver was out on injury for 2 weeks (SLC-R07)."
+        ]
+      }
+    },
+    "fri": {
+      "sheet": "Thursday Routing",
+      "routing_day": "thu",
+      "fresh": {
+        "block_title": "Thursday Fresh",
+        "relay_turns": {
+          "Boise Valley": 7,
+          "Montana": 6
+        },
+        "direct_doubles_drivers": {
+          "Eastern Idaho": 1,
+          "Highline": 2,
+          "Jackson": 1,
+          "Wyoming": 2
+        },
+        "unmapped_drivers": {},
+        "rows": [
+          {
+            "load_type": "Relay",
+            "label": "Boise Relays",
+            "doubles": 7
+          },
+          {
+            "load_type": "Relay",
+            "label": "Montana Relays",
+            "doubles": 6
+          },
+          {
+            "load_type": "DSD",
+            "label": "Wyoming",
+            "doubles": 3
+          },
+          {
+            "load_type": "DSD",
+            "label": "East Idaho",
+            "doubles": 1
+          },
+          {
+            "load_type": "DSD",
+            "label": "Highline",
+            "doubles": 2
+          }
+        ]
+      },
+      "frozen": {
+        "block_title": "Friday Frozen",
+        "relay_turns": {
+          "Boise Valley": 2,
+          "Montana": 1
+        },
+        "direct_doubles_drivers": {
+          "Highline": 1
+        },
+        "unmapped_drivers": {},
+        "rows": [
+          {
+            "load_type": "Relay",
+            "label": "Montana Relay",
+            "doubles": 1
+          },
+          {
+            "load_type": "DSD",
+            "label": "Highline Stores",
+            "doubles": 1
+          },
+          {
+            "load_type": "Relay",
+            "label": "Boise Relay",
+            "doubles": 2
+          }
+        ],
+        "combo_stores_listed": [
+          "3360",
+          "183",
+          "3174",
+          "3435",
+          "1509",
+          "171",
+          "2061",
+          "159",
+          "19",
+          "2761",
+          "145",
+          "155",
+          "3342",
+          "138",
+          "130"
+        ]
+      },
+      "grocery": {
+        "block_title": "Friday Grocery",
+        "relay_turns": {
+          "Boise Valley": 4,
+          "Montana": 5
+        },
+        "direct_doubles_drivers": {
+          "Eastern Idaho": 1,
+          "Highline": 3,
+          "Jackson": 1,
+          "Wyoming": 2
+        },
+        "unmapped_drivers": {},
+        "rows": [
+          {
+            "load_type": "Relay",
+            "label": "Montana Relays",
+            "doubles": 5
+          },
+          {
+            "load_type": "DSD",
+            "label": "Wyoming",
+            "doubles": 3
+          },
+          {
+            "load_type": "DSD",
+            "label": "Highline",
+            "doubles": 3
+          },
+          {
+            "load_type": "Relay",
+            "label": "Boise Relays",
+            "doubles": 4
+          },
+          {
+            "load_type": "DSD",
+            "label": "East Idaho",
+            "doubles": 1
+          }
+        ]
+      }
+    },
+    "sat": {
+      "sheet": "Fridy Routing",
+      "routing_day": "fri",
+      "fresh": {
+        "block_title": "Friday Fresh",
+        "relay_turns": {
+          "Boise Valley": 9,
+          "Montana": 7
+        },
+        "direct_doubles_drivers": {
+          "Elko": 1,
+          "Grand Junction": 1,
+          "Jackson": 1,
+          "Montana": 2,
+          "Montrose": 1,
+          "Wyoming": 1
+        },
+        "unmapped_drivers": {},
+        "rows": [
+          {
+            "load_type": "Relay",
+            "label": "Boise Relays",
+            "doubles": 9
+          },
+          {
+            "load_type": "Relay",
+            "label": "Montana Relays",
+            "doubles": 7
+          },
+          {
+            "load_type": "DSD",
+            "label": "Montana",
+            "doubles": 2
+          },
+          {
+            "load_type": "DSD",
+            "label": "Wyoming",
+            "doubles": 2
+          },
+          {
+            "load_type": "DSD",
+            "label": "Colorado",
+            "doubles": 2
+          },
+          {
+            "load_type": "DSD",
+            "label": "Elko",
+            "doubles": 1
+          }
+        ]
+      },
+      "frozen": {
+        "block_title": "Saturday Frozen",
+        "relay_turns": {
+          "Boise Valley": 2,
+          "Montana": 1
+        },
+        "direct_doubles_drivers": {
+          "Montana": 1
+        },
+        "unmapped_drivers": {},
+        "rows": [
+          {
+            "load_type": "Relay",
+            "label": "Montana Relay",
+            "doubles": 1
+          },
+          {
+            "load_type": "DSD",
+            "label": "Montana Relay",
+            "doubles": 1
+          },
+          {
+            "load_type": "Relay",
+            "label": "Boise Relay",
+            "doubles": 2
+          }
+        ],
+        "combo_stores_listed": [
+          "3360",
+          "3269",
+          "2625",
+          "130",
+          "3194",
+          "33",
+          "1533",
+          "1708",
+          "18",
+          "614",
+          "3197",
+          "1509",
+          "2106",
+          "19",
+          "339",
+          "1863",
+          "4040",
+          "897",
+          "155",
+          "1131"
+        ],
+        "notes": [
+          "A DSD row is labelled 'Montana Relay'; it is counted as 1 Montana direct-doubles driver(s) because the load type is DSD."
+        ]
+      },
+      "grocery": {
+        "block_title": "Saturday Grocery",
+        "relay_turns": {
+          "Boise Valley": 6,
+          "Montana": 8
+        },
+        "direct_doubles_drivers": {
+          "Elko": 1,
+          "Grand Junction": 1,
+          "Highline": 1,
+          "Jackson": 1,
+          "Montana": 1,
+          "Montrose": 1,
+          "Wyoming": 1
+        },
+        "unmapped_drivers": {},
+        "rows": [
+          {
+            "load_type": "Relay",
+            "label": "Boise Relays",
+            "doubles": 6
+          },
+          {
+            "load_type": "Relay",
+            "label": "Montana Relays",
+            "doubles": 8
+          },
+          {
+            "load_type": "DSD",
+            "label": "Montana",
+            "doubles": 1
+          },
+          {
+            "load_type": "DSD",
+            "label": "Wyoming",
+            "doubles": 2
+          },
+          {
+            "load_type": "DSD",
+            "label": "Highline",
+            "doubles": 1
+          },
+          {
+            "load_type": "DSD",
+            "label": "Colorado",
+            "doubles": 2
+          },
+          {
+            "load_type": "DSD",
+            "label": "Elko",
+            "doubles": 1
+          }
+        ]
+      }
+    }
+  }
+}

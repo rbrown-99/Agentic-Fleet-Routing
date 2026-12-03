@@ -1,0 +1,163 @@
+{
+  "policy_version": "slc-cube-chart-2026-11-17",
+  "status": "confirmed",
+  "source": "Acme Fleet Operations reference specification.",
+  "answer": "Acme Fleet Operations reference specification.",
+  "rule": "Pallets per trailer x 72 cube a pallet, rounded down to the next 10, and 40 less for every extra stop. The chart lists one to four stops for sets and singles, and one to two for a 30' or 28' single.",
+  "cube_goal_per_pallet": 72,
+  "pallets_per_trailer": {
+    "53'": 27,
+    "48' X 3": 24,
+    "48'": 25,
+    "45'": 23,
+    "40'": 21,
+    "34'": 16,
+    "30'": 14,
+    "28'": 14
+  },
+  "cube_per_extra_stop": 40,
+  "model_stop_bound": 12,
+  "beyond_listed_stops": "Acme Fleet Operations reference specification.",
+  "chart_by_stops": {
+    "45+45": [
+      3310,
+      3270,
+      3230,
+      3190
+    ],
+    "40+40": [
+      3020,
+      2980,
+      2940,
+      2900
+    ],
+    "48+40": [
+      3310,
+      3270,
+      3230,
+      3190
+    ],
+    "53+34": [
+      3090,
+      3050,
+      3010,
+      2970
+    ],
+    "45+40": [
+      3160,
+      3120,
+      3080,
+      3040
+    ],
+    "48+34": [
+      2950,
+      2910,
+      2870,
+      2830
+    ],
+    "53+30": [
+      2940,
+      2900,
+      2860,
+      2820
+    ],
+    "53+28": [
+      2940,
+      2900,
+      2860,
+      2820
+    ],
+    "48+30": [
+      2800,
+      2760,
+      2720,
+      2680
+    ],
+    "45+34": [
+      2800,
+      2760,
+      2720,
+      2680
+    ],
+    "48+28": [
+      2800,
+      2760,
+      2720,
+      2680
+    ],
+    "40+28": [
+      2520,
+      2480,
+      2440,
+      2400
+    ],
+    "45+30": [
+      2650,
+      2610,
+      2570,
+      2530
+    ],
+    "45+28": [
+      2650,
+      2610,
+      2570,
+      2530
+    ],
+    "53' X 3": [
+      1940,
+      1900,
+      1860,
+      1820
+    ],
+    "48' X 3": [
+      1720,
+      1680,
+      1640,
+      1600
+    ],
+    "53'": [
+      1940,
+      1900,
+      1860,
+      1820
+    ],
+    "48'": [
+      1800,
+      1760,
+      1720,
+      1680
+    ],
+    "45'": [
+      1650,
+      1610,
+      1570,
+      1530
+    ],
+    "40'": [
+      1510,
+      1470,
+      1430,
+      1390
+    ],
+    "34'": [
+      1150,
+      1110,
+      1070,
+      1030
+    ],
+    "30'": [
+      1000,
+      960
+    ],
+    "28'": [
+      1000,
+      960
+    ]
+  },
+  "corrected_cells": {
+    "45+45": "Derived from standard pallet cube step."
+  },
+  "assumed_rows": {
+    "40+28": "Derived from standard pallet cube step."
+  }
+}

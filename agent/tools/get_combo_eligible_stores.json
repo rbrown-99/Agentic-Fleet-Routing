@@ -1,0 +1,15 @@
+{
+  "type": "function",
+  "function": {
+    "name": "get_combo_eligible_stores",
+    "description": "Return the list of stores eligible for single-temp bulkhead combo trailers (Fresh+Grocery or Frozen+Grocery). Sourced from the Driver Schedule workbook's 'Grocery/Frozen Combo Stores' sub-blocks, unioned across every day-of-week sheet. Compatible freight may be combined within one store or across eligible stores when the routes share a direction and fit one legal single without regressing windows, miles, or cost. Fresh+Frozen and three-zone loads are not permitted in one trailer; SLC does not use dual-temp trailers.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "session_id": {"type": "string"}
+      },
+      "required": ["session_id"]
+    }
+  },
+  "endpoint": {"method": "GET", "path": "/api/staffing/{session_id} (derived)"}
+}

@@ -1,0 +1,15 @@
+{
+  "type": "function",
+  "function": {
+    "name": "get_staffing",
+    "description": "Return the parsed Driver Schedule + per-store length restriction reference data for the current session. Use this when the dispatcher asks about daily driver / trailer capacity ('how many doubles do we have Tuesday?'), the combo-store list, or per-store trailer-length caps. The same payload backs the UI 'Daily staffing' panel.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "session_id": {"type": "string"}
+      },
+      "required": ["session_id"]
+    }
+  },
+  "endpoint": {"method": "GET", "path": "/api/staffing/{session_id}"}
+}

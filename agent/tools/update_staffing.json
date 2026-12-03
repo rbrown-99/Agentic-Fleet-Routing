@@ -1,0 +1,34 @@
+{
+  "type": "function",
+  "function": {
+    "name": "update_staffing",
+    "description": "Patch one or more daily profiles' driver/trailer caps and optionally re-run validation in place. Each entry in `profiles` is a dict with required `day_of_week` (SUN..SAT) plus any subset of: max_doubles_fresh, max_singles_fresh, max_doubles_frozen, max_singles_frozen, max_doubles_grocery, max_singles_grocery, combo_eligible_stores. When `revalidate=true` (default), the server re-runs the validator against `plan_day_of_week` (or the first loaded profile when omitted) and the response carries the refreshed `result` envelope. Faster than re-uploading the workbook for on-the-fly changes.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "session_id": {"type": "string"},
+        "profiles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "day_of_week":          {"type": "string", "description": "SUN | MON | TUE | WED | THU | FRI | SAT"},
+              "max_doubles_fresh":    {"type": "integer", "minimum": 0},
+              "max_singles_fresh":    {"type": "integer", "minimum": 0},
+              "max_doubles_frozen":   {"type": "integer", "minimum": 0},
+              "max_singles_frozen":   {"type": "integer", "minimum": 0},
+              "max_doubles_grocery":  {"type": "integer", "minimum": 0},
+              "max_singles_grocery":  {"type": "integer", "minimum": 0},
+              "combo_eligible_stores":{"type": "array", "items": {"type": "string"}}
+            },
+            "required": ["day_of_week"]
+          }
+        },
+        "revalidate":       {"type": "boolean", "default": true},
+        "plan_day_of_week": {"type": "string", "description": "Which day's caps the validator compares the plan against (defaults to the first loaded profile)."}
+      },
+      "required": ["session_id", "profiles"]
+    }
+  },
+  "endpoint": {"method": "PUT", "path": "/api/staffing/{session_id}"}
+}

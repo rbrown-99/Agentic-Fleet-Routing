@@ -1,0 +1,7 @@
+/* Agentic Fleet Routing — modular stylesheet entrypoint (cascade order preserved). */
+@import './styles/01-foundation-and-shell.css';
+@import './styles/02-pages-and-analysis.css';
+@import './styles/03-drawer-and-tools.css';
+@import './styles/04-boards-and-glass.css';
+@import './styles/05-questions-and-activity.css';
+@import './styles/06-manual-edits-and-changelog.css';

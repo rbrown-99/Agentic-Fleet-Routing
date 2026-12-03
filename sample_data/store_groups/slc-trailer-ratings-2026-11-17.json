@@ -1,0 +1,25 @@
+{
+  "policy_version": "slc-trailer-ratings-2026-11-17",
+  "status": "confirmed",
+  "source": "Acme Fleet Operations reference specification.",
+  "answer": "Acme Fleet Operations reference specification.",
+  "remove": [
+    "53' X 3"
+  ],
+  "weights": {
+    "53'": 42000,
+    "48'": 42000,
+    "45'": 42000,
+    "40'": 42000
+  },
+  "add_sets": [
+    {
+      "trailer_config": "40+28",
+      "like": "48+28",
+      "description": "40' lead and 28' pup on a tandem axle dolly",
+      "max_weight_lbs": 61000
+    }
+  ],
+  "left_unchanged": "The 48' X 3 (three axles, 46,500 lb, closed to Colorado since 2026-10-14). The 34', 30' and 28' singles keep the reference workbook's 41,000 lb: the answer names the 53', 48', 45' and 40' only. The other sets keep the workbook's weights.",
+  "open_questions": "The cube and the stop limit of a 40/28 (the pilot takes its cube from the cube chart's own rule, )."
+}

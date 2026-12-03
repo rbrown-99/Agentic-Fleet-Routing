@@ -1,0 +1,29 @@
+{
+  "policy_version": "slc-boise-en-route-2026-10-14",
+  "status": "confirmed",
+  "source": "Acme Fleet Operations reference specification.",
+  "answer": "Acme Fleet Operations reference specification.",
+  "stores": {
+    "4139": {
+      "driver": "SLC",
+      "where": "on the way to Bliss, before the exchange",
+      "cite": "2026-10-09, SLC-R39"
+    },
+    "22940": {
+      "driver": "SLC",
+      "where": "on the way to Bliss, before the exchange (Kimberly, about 3 miles past Twin Falls)",
+      "cite": "2026-10-14, SLC-R45"
+    },
+    "130": {
+      "driver": "Sundries",
+      "where": "straight from Bliss, then on to Sundries",
+      "cite": "2026-10-09, SLC-R39"
+    },
+    "165": {
+      "driver": "Sundries",
+      "where": "on the way back from Bliss, before Sundries",
+      "cite": "2026-10-09, SLC-R39"
+    }
+  },
+  "rule": "A Boise relay store that sits before the Bliss relay point on the way from SLC is delivered by the SLC driver, once with both trailers. 4139 and 22940 are the two such stores on the Boise relay list; every other one is in the Boise Valley, past Bliss, and 130 (Hailey) is up the Wood River spur and delivered by the Sundries driver."
+}

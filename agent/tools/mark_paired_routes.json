@@ -1,0 +1,18 @@
+{
+  "type": "function",
+  "function": {
+    "name": "mark_paired_routes",
+    "description": "Explicit future/manual scenario only: mark routes as paired-driver / team / sleeper-cab and re-validate WITHOUT re-solving the VRP. SLC does not normally staff teams, so never select or recommend this tool for a generic HOS finding; prefer relay turns on configured lanes and re-cluster/split elsewhere. When the user explicitly requests team modeling, this lifts the 11h solo HOS cap to a placeholder 20h cap for the listed routes. It does not model alternating sleeper-berth shifts, weekly HOS, or a 34h reset. Pairings reset on the next reoptimize or append_orders, and pairing does not fix window-risk or late arrivals.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "session_id":     {"type": "string"},
+        "route_ids":      {"type": "array", "items": {"type": "string"}, "description": "Explicit list of route IDs (e.g. ['R03-45-FREEZER_0F','R07-53-AMBIENT'])."},
+        "all_candidates": {"type": "boolean", "description": "Shortcut for an explicit broad pairing request only, such as 'pair all routes for a future team scenario'. Never infer this from a generic HOS question."},
+        "mode":           {"type": "string", "enum": ["replace", "add", "remove"], "default": "replace", "description": "`replace` sets the paired set to exactly the given IDs; `add` unions; `remove` un-pairs the IDs."}
+      },
+      "required": ["session_id"]
+    }
+  },
+  "endpoint": {"method": "POST", "path": "/api/mark-paired/{session_id}", "content_type": "application/json"}
+}

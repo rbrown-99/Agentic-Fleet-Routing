@@ -1,0 +1,5683 @@
+{
+  "schema_version": "acme.dc-reference/v1",
+  "profile_id": "denver",
+  "version": "2026-12-01",
+  "dc": {
+    "location_code": "05-DC",
+    "name": "Acme Front Range Distribution Center (DC 05)",
+    "city": "Denver",
+    "state": "CO",
+    "latitude": 39.779724957071295,
+    "longitude": -104.9335205554964,
+    "time_zone": "America/Denver",
+    "coordinate_source": "Synthetic Front Range hub specification"
+  },
+  "equipment": {
+    "trailer_config": "53'",
+    "description": "53' tandem single \u00b7 dry, reefer or multi-temp",
+    "max_weight_lbs": 44000.0,
+    "max_cube": 1850.0,
+    "max_stops": 5,
+    "frozen_only_max_stops": 10,
+    "source": "Standard 53-foot multi-temp fleet specification (1,850 cube, up to 44,000 lb)"
+  },
+  "sources": [
+    {
+      "component": "store_list",
+      "name": "Acme_Denver_Store_Locations.xlsx",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "bytes": 18400
+    },
+    {
+      "component": "delivery_schedule",
+      "name": "Acme_Denver_Delivery_Windows.xlsx",
+      "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "bytes": 42100
+    },
+    {
+      "component": "dispatch_sequence",
+      "name": "Acme_Denver_Dispatch_Sequence.xlsx",
+      "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+      "bytes": 16200
+    }
+  ],
+  "stores": [
+    {
+      "code": "1045",
+      "city": "Ft Lupton",
+      "state": "CO",
+      "zip": "80621",
+      "latitude": 40.074572,
+      "longitude": -104.804928,
+      "source": "store_list"
+    },
+    {
+      "code": "1116",
+      "city": "Longmont",
+      "state": "CO",
+      "zip": "80501",
+      "latitude": 40.15661,
+      "longitude": -105.113203,
+      "source": "store_list"
+    },
+    {
+      "code": "1248",
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80211",
+      "latitude": 39.755666,
+      "longitude": -105.02327,
+      "source": "store_list"
+    },
+    {
+      "code": "1267",
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80222",
+      "latitude": 39.66045,
+      "longitude": -104.915645,
+      "source": "store_list"
+    },
+    {
+      "code": "1286",
+      "city": "Manitou Springs",
+      "state": "CO",
+      "zip": "80904",
+      "latitude": 38.848886,
+      "longitude": -104.878852,
+      "source": "store_list"
+    },
+    {
+      "code": "1438",
+      "city": "Aztec",
+      "state": "NM",
+      "zip": "87410",
+      "latitude": 36.820839,
+      "longitude": -108.000319,
+      "source": "store_list"
+    },
+    {
+      "code": "1440",
+      "city": "Monument",
+      "state": "CO",
+      "zip": "80132",
+      "latitude": 39.093965,
+      "longitude": -104.8672,
+      "source": "store_list"
+    },
+    {
+      "code": "1446",
+      "city": "Parker",
+      "state": "CO",
+      "zip": "80134",
+      "latitude": 39.517776,
+      "longitude": -104.7684,
+      "source": "store_list"
+    },
+    {
+      "code": "1463",
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80210",
+      "latitude": 39.67681,
+      "longitude": -104.972799,
+      "source": "store_list"
+    },
+    {
+      "code": "1466",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "zip": "80909",
+      "latitude": 38.848727,
+      "longitude": -104.772825,
+      "source": "store_list"
+    },
+    {
+      "code": "1479",
+      "city": "Wheat Ridge",
+      "state": "CO",
+      "zip": "80033",
+      "latitude": 39.770033,
+      "longitude": -105.077291,
+      "source": "store_list"
+    },
+    {
+      "code": "1480",
+      "city": "Highlands Ranch",
+      "state": "CO",
+      "zip": "80129",
+      "latitude": 39.548374,
+      "longitude": -104.998995,
+      "source": "store_list"
+    },
+    {
+      "code": "1499",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "zip": "80922",
+      "latitude": 38.873371,
+      "longitude": -104.724628,
+      "source": "store_list"
+    },
+    {
+      "code": "1548",
+      "city": "Lone Tree",
+      "state": "CO",
+      "zip": "80129",
+      "latitude": 39.53534,
+      "longitude": -104.883247,
+      "source": "store_list"
+    },
+    {
+      "code": "1552",
+      "city": "Fort Collins",
+      "state": "CO",
+      "zip": "80525",
+      "latitude": 40.530131,
+      "longitude": -105.053295,
+      "source": "store_list"
+    },
+    {
+      "code": "1554",
+      "city": "Rapid City",
+      "state": "SD",
+      "zip": "57701",
+      "latitude": 44.076897,
+      "longitude": -103.256453,
+      "source": "store_list"
+    },
+    {
+      "code": "1568",
+      "city": "Fraser",
+      "state": "CO",
+      "zip": "80442",
+      "latitude": 39.949591,
+      "longitude": -105.813441,
+      "source": "store_list"
+    },
+    {
+      "code": "1577",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "zip": "80906",
+      "latitude": 38.766883,
+      "longitude": -104.816403,
+      "source": "store_list"
+    },
+    {
+      "code": "1578",
+      "city": "Woodland Park",
+      "state": "CO",
+      "zip": "80863",
+      "latitude": 38.985692,
+      "longitude": -105.049601,
+      "source": "store_list"
+    },
+    {
+      "code": "1599",
+      "city": "Littleton",
+      "state": "CO",
+      "zip": "80127",
+      "latitude": 39.575945,
+      "longitude": -105.138535,
+      "source": "store_list"
+    },
+    {
+      "code": "1614",
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80218",
+      "latitude": 39.724286,
+      "longitude": -104.979475,
+      "source": "store_list"
+    },
+    {
+      "code": "1615",
+      "city": "Boulder",
+      "state": "CO",
+      "zip": "80302",
+      "latitude": 40.031124,
+      "longitude": -105.262885,
+      "source": "store_list"
+    },
+    {
+      "code": "1635",
+      "city": "Federal Heights",
+      "state": "CO",
+      "zip": "80260",
+      "latitude": 39.885735,
+      "longitude": -105.021769,
+      "source": "store_list"
+    },
+    {
+      "code": "1644",
+      "city": "Falcon",
+      "state": "CO",
+      "zip": "80831",
+      "latitude": 38.946432,
+      "longitude": -104.598417,
+      "source": "store_list"
+    },
+    {
+      "code": "1656",
+      "city": "Superior",
+      "state": "CO",
+      "zip": "80027",
+      "latitude": 39.925689,
+      "longitude": -105.153608,
+      "source": "store_list"
+    },
+    {
+      "code": "1667",
+      "city": "Erie",
+      "state": "CO",
+      "zip": "80516",
+      "latitude": 40.015018,
+      "longitude": -105.100064,
+      "source": "store_list"
+    },
+    {
+      "code": "1681",
+      "city": "Alamosa",
+      "state": "CO",
+      "zip": "81101",
+      "latitude": 37.464649,
+      "longitude": -105.871852,
+      "source": "store_list"
+    },
+    {
+      "code": "1760",
+      "city": "Pueblo",
+      "state": "CO",
+      "zip": "81007",
+      "latitude": 38.327441,
+      "longitude": -104.696136,
+      "source": "store_list"
+    },
+    {
+      "code": "1791",
+      "city": "Windsor",
+      "state": "CO",
+      "zip": "80550",
+      "latitude": 40.474861,
+      "longitude": -104.925882,
+      "source": "store_list"
+    },
+    {
+      "code": "1828",
+      "city": "Firestone",
+      "state": "CO",
+      "zip": "80504",
+      "latitude": 40.117526,
+      "longitude": -104.935856,
+      "source": "store_list"
+    },
+    {
+      "code": "1873",
+      "city": "Thornton",
+      "state": "CO",
+      "zip": "80229",
+      "latitude": 39.877144,
+      "longitude": -104.97654,
+      "source": "store_list"
+    },
+    {
+      "code": "1877",
+      "city": "Castle Rock",
+      "state": "CO",
+      "zip": "80104",
+      "latitude": 39.361029,
+      "longitude": -104.860826,
+      "source": "store_list"
+    },
+    {
+      "code": "1892",
+      "city": "Cortez",
+      "state": "CO",
+      "zip": "81321",
+      "latitude": 37.355104,
+      "longitude": -108.566737,
+      "source": "store_list"
+    },
+    {
+      "code": "1928",
+      "city": "Aurora",
+      "state": "CO",
+      "zip": "80013",
+      "latitude": 39.64576,
+      "longitude": -104.768327,
+      "source": "store_list"
+    },
+    {
+      "code": "1975",
+      "city": "Fountain",
+      "state": "CO",
+      "zip": "80911",
+      "latitude": 38.720619,
+      "longitude": -104.696993,
+      "source": "store_list"
+    },
+    {
+      "code": "1998",
+      "city": "Arvada",
+      "state": "CO",
+      "zip": "80003",
+      "latitude": 39.843935,
+      "longitude": -105.085446,
+      "source": "store_list"
+    },
+    {
+      "code": "2004",
+      "city": "Farmington",
+      "state": "NM",
+      "zip": "87401",
+      "latitude": 36.748961,
+      "longitude": -108.164402,
+      "source": "store_list"
+    },
+    {
+      "code": "22804",
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80204",
+      "latitude": 39.735677,
+      "longitude": -105.031824,
+      "source": "store_list"
+    },
+    {
+      "code": "22805",
+      "city": "Broomfield",
+      "state": "CO",
+      "zip": "80020",
+      "latitude": 39.903586,
+      "longitude": -105.073081,
+      "source": "store_list"
+    },
+    {
+      "code": "22806",
+      "city": "Aurora",
+      "state": "CO",
+      "zip": "80011",
+      "latitude": 39.759578,
+      "longitude": -104.813923,
+      "source": "store_list"
+    },
+    {
+      "code": "22807",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "zip": "80909",
+      "latitude": 38.859884,
+      "longitude": -104.756876,
+      "source": "store_list"
+    },
+    {
+      "code": "22809",
+      "city": "Centennial",
+      "state": "CO",
+      "zip": "80112",
+      "latitude": 39.591294,
+      "longitude": -104.845902,
+      "source": "store_list"
+    },
+    {
+      "code": "22815",
+      "city": "Pueblo",
+      "state": "CO",
+      "zip": "81003",
+      "latitude": 38.27275,
+      "longitude": -104.606856,
+      "source": "store_list"
+    },
+    {
+      "code": "22819",
+      "city": "Boulder",
+      "state": "CO",
+      "zip": "80301",
+      "latitude": 40.01373,
+      "longitude": -105.237668,
+      "source": "store_list"
+    },
+    {
+      "code": "2341",
+      "city": "Ft Morgan",
+      "state": "CO",
+      "zip": "80701",
+      "latitude": 40.254215,
+      "longitude": -103.807315,
+      "source": "store_list"
+    },
+    {
+      "code": "2342",
+      "city": "Lakewood",
+      "state": "CO",
+      "zip": "80226",
+      "latitude": 39.675771,
+      "longitude": -105.117298,
+      "source": "store_list"
+    },
+    {
+      "code": "244",
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80211",
+      "latitude": 39.780378,
+      "longitude": -105.043059,
+      "source": "store_list"
+    },
+    {
+      "code": "2462",
+      "city": "Wheatland",
+      "state": "WY",
+      "zip": "82201",
+      "latitude": 42.062237,
+      "longitude": -104.965984,
+      "source": "store_list"
+    },
+    {
+      "code": "2466",
+      "city": "Laramie",
+      "state": "WY",
+      "zip": "82070",
+      "latitude": 41.319754,
+      "longitude": -105.600178,
+      "source": "store_list"
+    },
+    {
+      "code": "2555",
+      "city": "Sidney",
+      "state": "NE",
+      "zip": "69162",
+      "latitude": 41.14413,
+      "longitude": -102.986859,
+      "source": "store_list"
+    },
+    {
+      "code": "2624",
+      "city": "Broomfield",
+      "state": "CO",
+      "zip": "80020",
+      "latitude": 39.960517,
+      "longitude": -105.034257,
+      "source": "store_list"
+    },
+    {
+      "code": "2667",
+      "city": "Cheyenne",
+      "state": "WY",
+      "zip": "82007",
+      "latitude": 41.110079,
+      "longitude": -104.801289,
+      "source": "store_list"
+    },
+    {
+      "code": "27",
+      "city": "Littleton",
+      "state": "CO",
+      "zip": "80127",
+      "latitude": 39.625294,
+      "longitude": -105.117185,
+      "source": "store_list"
+    },
+    {
+      "code": "2714",
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80220",
+      "latitude": 39.740018,
+      "longitude": -104.910289,
+      "source": "store_list"
+    },
+    {
+      "code": "2722",
+      "city": "Roxborough",
+      "state": "CO",
+      "zip": "80125",
+      "latitude": 39.485453,
+      "longitude": -105.080511,
+      "source": "store_list"
+    },
+    {
+      "code": "2791",
+      "city": "Littleton",
+      "state": "CO",
+      "zip": "80120",
+      "latitude": 39.581061,
+      "longitude": -104.990722,
+      "source": "store_list"
+    },
+    {
+      "code": "2792",
+      "city": "Conifer",
+      "state": "CO",
+      "zip": "80433",
+      "latitude": 39.526079,
+      "longitude": -105.299112,
+      "source": "store_list"
+    },
+    {
+      "code": "2810",
+      "city": "Monte Vista",
+      "state": "CO",
+      "zip": "81144",
+      "latitude": 37.581355,
+      "longitude": -106.142007,
+      "source": "store_list"
+    },
+    {
+      "code": "2812",
+      "city": "Louisville",
+      "state": "CO",
+      "zip": "80027",
+      "latitude": 39.9609,
+      "longitude": -105.143766,
+      "source": "store_list"
+    },
+    {
+      "code": "2816",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "zip": "80906",
+      "latitude": 38.802751,
+      "longitude": -104.825863,
+      "source": "store_list"
+    },
+    {
+      "code": "2817",
+      "city": "Salida",
+      "state": "CO",
+      "zip": "81201",
+      "latitude": 38.531047,
+      "longitude": -105.999344,
+      "source": "store_list"
+    },
+    {
+      "code": "2824",
+      "city": "Leadville",
+      "state": "CO",
+      "zip": "80461",
+      "latitude": 39.264506,
+      "longitude": -106.289717,
+      "source": "store_list"
+    },
+    {
+      "code": "2839",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "zip": "80919",
+      "latitude": 38.929735,
+      "longitude": -104.849279,
+      "source": "store_list"
+    },
+    {
+      "code": "2910",
+      "city": "Longmont",
+      "state": "CO",
+      "zip": "80501",
+      "latitude": 40.18584,
+      "longitude": -105.124051,
+      "source": "store_list"
+    },
+    {
+      "code": "2911",
+      "city": "Boulder",
+      "state": "CO",
+      "zip": "80302",
+      "latitude": 40.017081,
+      "longitude": -105.263683,
+      "source": "store_list"
+    },
+    {
+      "code": "2913",
+      "city": "Fort Collins",
+      "state": "CO",
+      "zip": "80526",
+      "latitude": 40.551572,
+      "longitude": -105.11608,
+      "source": "store_list"
+    },
+    {
+      "code": "2917",
+      "city": "Brighton",
+      "state": "CO",
+      "zip": "80601",
+      "latitude": 39.986083,
+      "longitude": -104.797829,
+      "source": "store_list"
+    },
+    {
+      "code": "2918",
+      "city": "Greeley",
+      "state": "CO",
+      "zip": "80631",
+      "latitude": 40.421112,
+      "longitude": -104.737666,
+      "source": "store_list"
+    },
+    {
+      "code": "2919",
+      "city": "Boulder",
+      "state": "CO",
+      "zip": "80302",
+      "latitude": 39.997371,
+      "longitude": -105.235702,
+      "source": "store_list"
+    },
+    {
+      "code": "322",
+      "city": "Golden",
+      "state": "CO",
+      "zip": "80401",
+      "latitude": 39.75605,
+      "longitude": -105.216063,
+      "source": "store_list"
+    },
+    {
+      "code": "3399",
+      "city": "Burlington",
+      "state": "CO",
+      "zip": "80807",
+      "latitude": 39.301596,
+      "longitude": -102.279018,
+      "source": "store_list"
+    },
+    {
+      "code": "3727",
+      "city": "Walsenburg",
+      "state": "CO",
+      "zip": "81089",
+      "latitude": 37.625329,
+      "longitude": -104.779531,
+      "source": "store_list"
+    },
+    {
+      "code": "3728",
+      "city": "Canon City",
+      "state": "CO",
+      "zip": "81212",
+      "latitude": 38.444159,
+      "longitude": -105.230809,
+      "source": "store_list"
+    },
+    {
+      "code": "3729",
+      "city": "Pueblo",
+      "state": "CO",
+      "zip": "81005",
+      "latitude": 38.246517,
+      "longitude": -104.643256,
+      "source": "store_list"
+    },
+    {
+      "code": "3836",
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80230",
+      "latitude": 39.709272,
+      "longitude": -104.902431,
+      "source": "store_list"
+    },
+    {
+      "code": "390",
+      "city": "Idaho Springs",
+      "state": "CO",
+      "zip": "80452",
+      "latitude": 39.745252,
+      "longitude": -105.501297,
+      "source": "store_list"
+    },
+    {
+      "code": "41",
+      "city": "Green Mountain",
+      "state": "CO",
+      "zip": "80228",
+      "latitude": 39.695645,
+      "longitude": -105.143644,
+      "source": "store_list"
+    },
+    {
+      "code": "4613P",
+      "city": "Woodland Park",
+      "state": "CO",
+      "zip": "80863",
+      "latitude": 38.980536,
+      "longitude": -105.047248,
+      "source": "store_list"
+    },
+    {
+      "code": "4614P",
+      "city": "Firestone",
+      "state": "CO",
+      "zip": "80504",
+      "latitude": 40.120307,
+      "longitude": -104.943546,
+      "source": "store_list"
+    },
+    {
+      "code": "4615P",
+      "city": "Falcon",
+      "state": "CO",
+      "zip": "80831",
+      "latitude": 38.941073,
+      "longitude": -104.599047,
+      "source": "store_list"
+    },
+    {
+      "code": "467",
+      "city": "Douglas",
+      "state": "WY",
+      "zip": "82633",
+      "latitude": 42.741979,
+      "longitude": -105.367012,
+      "source": "store_list"
+    },
+    {
+      "code": "549",
+      "city": "Alliance",
+      "state": "NE",
+      "zip": "69301",
+      "latitude": 42.101519,
+      "longitude": -102.866333,
+      "source": "store_list"
+    },
+    {
+      "code": "556",
+      "city": "Scottsbluff",
+      "state": "NE",
+      "zip": "69361",
+      "latitude": 41.852549,
+      "longitude": -103.657176,
+      "source": "store_list"
+    },
+    {
+      "code": "557",
+      "city": "Ogallala",
+      "state": "NE",
+      "zip": "69153",
+      "latitude": 41.125249,
+      "longitude": -101.717717,
+      "source": "store_list"
+    },
+    {
+      "code": "581",
+      "city": "Rapid City",
+      "state": "SD",
+      "zip": "57701",
+      "latitude": 44.069841,
+      "longitude": -103.23458,
+      "source": "store_list"
+    },
+    {
+      "code": "583",
+      "city": "Spearfish",
+      "state": "SD",
+      "zip": "57783",
+      "latitude": 44.494159,
+      "longitude": -103.858329,
+      "source": "store_list"
+    },
+    {
+      "code": "60",
+      "city": "Casper",
+      "state": "WY",
+      "zip": "82601",
+      "latitude": 42.832544,
+      "longitude": -106.338813,
+      "source": "store_list"
+    },
+    {
+      "code": "617",
+      "city": "Gunnison",
+      "state": "CO",
+      "zip": "81230",
+      "latitude": 38.548466,
+      "longitude": -106.932714,
+      "source": "store_list"
+    },
+    {
+      "code": "62",
+      "city": "Casper",
+      "state": "WY",
+      "zip": "82609",
+      "latitude": 42.845713,
+      "longitude": -106.291645,
+      "source": "store_list"
+    },
+    {
+      "code": "631",
+      "city": "Vail",
+      "state": "CO",
+      "zip": "81657",
+      "latitude": 39.627866,
+      "longitude": -106.422105,
+      "source": "store_list"
+    },
+    {
+      "code": "637",
+      "city": "Steamboat Springs",
+      "state": "CO",
+      "zip": "80477",
+      "latitude": 40.466978,
+      "longitude": -106.82568,
+      "source": "store_list"
+    },
+    {
+      "code": "64",
+      "city": "Sheridan",
+      "state": "WY",
+      "zip": "82801",
+      "latitude": 44.77456,
+      "longitude": -106.939894,
+      "source": "store_list"
+    },
+    {
+      "code": "65",
+      "city": "Cheyenne",
+      "state": "WY",
+      "zip": "82001",
+      "latitude": 41.142157,
+      "longitude": -104.764353,
+      "source": "store_list"
+    },
+    {
+      "code": "66",
+      "city": "Cheyenne",
+      "state": "WY",
+      "zip": "82009",
+      "latitude": 41.1759,
+      "longitude": -104.826228,
+      "source": "store_list"
+    },
+    {
+      "code": "67",
+      "city": "Gillette",
+      "state": "WY",
+      "zip": "82718",
+      "latitude": 44.275088,
+      "longitude": -105.499169,
+      "source": "store_list"
+    },
+    {
+      "code": "722",
+      "city": "Trinidad",
+      "state": "CO",
+      "zip": "81082",
+      "latitude": 37.164376,
+      "longitude": -104.505791,
+      "source": "store_list"
+    },
+    {
+      "code": "8",
+      "city": "Englewood",
+      "state": "CO",
+      "zip": "80112",
+      "latitude": 39.595323,
+      "longitude": -104.907583,
+      "source": "store_list"
+    },
+    {
+      "code": "801",
+      "city": "Durango",
+      "state": "CO",
+      "zip": "81301",
+      "latitude": 37.273322,
+      "longitude": -107.8875,
+      "source": "store_list"
+    },
+    {
+      "code": "803",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "zip": "80918",
+      "latitude": 38.930779,
+      "longitude": -104.738937,
+      "source": "store_list"
+    },
+    {
+      "code": "804",
+      "city": "Loveland",
+      "state": "CO",
+      "zip": "80538",
+      "latitude": 40.406426,
+      "longitude": -105.099073,
+      "source": "store_list"
+    },
+    {
+      "code": "812",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "zip": "80907",
+      "latitude": 38.858474,
+      "longitude": -104.814891,
+      "source": "store_list"
+    },
+    {
+      "code": "816",
+      "city": "Pueblo",
+      "state": "CO",
+      "zip": "81008",
+      "latitude": 38.310215,
+      "longitude": -104.625157,
+      "source": "store_list"
+    },
+    {
+      "code": "824",
+      "city": "Farmington",
+      "state": "NM",
+      "zip": "87402",
+      "latitude": 36.7607,
+      "longitude": -108.145045,
+      "source": "store_list"
+    },
+    {
+      "code": "836",
+      "city": "Frisco",
+      "state": "CO",
+      "zip": "80443",
+      "latitude": 39.592945,
+      "longitude": -106.099864,
+      "source": "store_list"
+    },
+    {
+      "code": "839",
+      "city": "Littleton",
+      "state": "CO",
+      "zip": "80128",
+      "latitude": 39.567197,
+      "longitude": -105.111379,
+      "source": "store_list"
+    },
+    {
+      "code": "840",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "zip": "80920",
+      "latitude": 38.964545,
+      "longitude": -104.768243,
+      "source": "store_list"
+    },
+    {
+      "code": "841",
+      "city": "Aurora",
+      "state": "CO",
+      "zip": "80011",
+      "latitude": 39.694093,
+      "longitude": -104.787689,
+      "source": "store_list"
+    },
+    {
+      "code": "876",
+      "city": "Fort Collins",
+      "state": "CO",
+      "zip": "80524",
+      "latitude": 40.578099,
+      "longitude": -105.055661,
+      "source": "store_list"
+    },
+    {
+      "code": "879",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "zip": "80919",
+      "latitude": 38.90038,
+      "longitude": -104.847922,
+      "source": "store_list"
+    },
+    {
+      "code": "885",
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80209",
+      "latitude": 39.705423,
+      "longitude": -104.990035,
+      "source": "store_list"
+    },
+    {
+      "code": "892",
+      "city": "Thornton",
+      "state": "CO",
+      "zip": "80229",
+      "latitude": 39.878206,
+      "longitude": -104.941095,
+      "source": "store_list"
+    },
+    {
+      "code": "899",
+      "city": "Aurora",
+      "state": "CO",
+      "zip": "80016",
+      "latitude": 39.609219,
+      "longitude": -104.714717,
+      "source": "store_list"
+    },
+    {
+      "code": "914",
+      "city": "Loveland",
+      "state": "CO",
+      "zip": "80537",
+      "latitude": 40.412981,
+      "longitude": -105.115085,
+      "source": "store_list"
+    },
+    {
+      "code": "920",
+      "city": "Estes Park",
+      "state": "CO",
+      "zip": "80517",
+      "latitude": 40.379536,
+      "longitude": -105.521959,
+      "source": "store_list"
+    },
+    {
+      "code": "1532",
+      "city": "Elizabeth",
+      "state": "CO",
+      "zip": "80107",
+      "latitude": 39.360305,
+      "longitude": -104.610722,
+      "source": "store_list"
+    },
+    {
+      "code": "2246",
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80205",
+      "latitude": 39.75497,
+      "longitude": -104.97217,
+      "source": "store_list"
+    },
+    {
+      "code": "2612",
+      "city": "Aurora",
+      "state": "CO",
+      "zip": "80302",
+      "latitude": 39.689612,
+      "longitude": -104.865835,
+      "source": "store_list"
+    },
+    {
+      "code": "2666",
+      "city": "Greeley",
+      "state": "CO",
+      "zip": "80631",
+      "latitude": 40.391342,
+      "longitude": -104.746548,
+      "source": "store_list"
+    },
+    {
+      "code": "10",
+      "city": "Evergreen",
+      "state": "CO",
+      "zip": "80439",
+      "latitude": 39.646609,
+      "longitude": -105.339588,
+      "source": "store_list"
+    },
+    {
+      "code": "1038",
+      "city": "Denver",
+      "state": "CO",
+      "zip": "",
+      "latitude": 39.681638,
+      "longitude": -104.943994,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "137",
+      "city": "Aurora",
+      "state": "CO",
+      "zip": "",
+      "latitude": 39.700575,
+      "longitude": -104.842836,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "139",
+      "city": "Aurora",
+      "state": "CO",
+      "zip": "",
+      "latitude": 39.634961,
+      "longitude": -104.792856,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "1634",
+      "city": "Longmont",
+      "state": "CO",
+      "zip": "",
+      "latitude": 40.18571,
+      "longitude": -105.066426,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "17",
+      "city": "Englewood",
+      "state": "CO",
+      "zip": "",
+      "latitude": 39.657021,
+      "longitude": -104.98119,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "1721",
+      "city": "Lamar",
+      "state": "CO",
+      "zip": "",
+      "latitude": 38.084078,
+      "longitude": -102.610449,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "1792",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "zip": "",
+      "latitude": 38.817979,
+      "longitude": -104.747315,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "2469",
+      "city": "Cheyenne",
+      "state": "WY",
+      "zip": "",
+      "latitude": 41.143019,
+      "longitude": -104.787763,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "2520",
+      "city": "Burlington",
+      "state": "CO",
+      "zip": "",
+      "latitude": 39.297856,
+      "longitude": -102.27242,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "2563",
+      "city": "Chadron",
+      "state": "NE",
+      "zip": "",
+      "latitude": 42.825174,
+      "longitude": -103.006418,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "2895",
+      "city": "Centennial",
+      "state": "CO",
+      "zip": "",
+      "latitude": 39.578491,
+      "longitude": -104.959563,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "2915",
+      "city": "Loveland",
+      "state": "CO",
+      "zip": "",
+      "latitude": 40.39661,
+      "longitude": -105.071485,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "344",
+      "city": "Lakewood",
+      "state": "CO",
+      "zip": "",
+      "latitude": 39.7339,
+      "longitude": -105.097743,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "3723",
+      "city": "La Junta",
+      "state": "CO",
+      "zip": "",
+      "latitude": 37.981822,
+      "longitude": -103.552438,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "4025",
+      "city": "Billings",
+      "state": "MT",
+      "zip": "",
+      "latitude": 45.793014,
+      "longitude": -108.510423,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "4041",
+      "city": "Billings",
+      "state": "MT",
+      "zip": "",
+      "latitude": 45.787671,
+      "longitude": -108.59589,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "4603P",
+      "city": "Longmont",
+      "state": "CO",
+      "zip": "",
+      "latitude": 40.189247,
+      "longitude": -105.133459,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "4604P",
+      "city": "Aurora",
+      "state": "CO",
+      "zip": "",
+      "latitude": 39.654512,
+      "longitude": -104.776185,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "4613",
+      "city": "",
+      "state": "CO",
+      "zip": "",
+      "latitude": 38.979928,
+      "longitude": -105.046492,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "4614",
+      "city": "",
+      "state": "CO",
+      "zip": "",
+      "latitude": 40.124596,
+      "longitude": -104.939218,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "4615C",
+      "city": "Falcon",
+      "state": "CO",
+      "zip": "",
+      "latitude": 38.943483,
+      "longitude": -104.606762,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "683",
+      "city": "Farmington",
+      "state": "NM",
+      "zip": "",
+      "latitude": 36.730968,
+      "longitude": -108.215982,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "835",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "zip": "",
+      "latitude": 38.907704,
+      "longitude": -104.774973,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "862",
+      "city": "Fort Collins",
+      "state": "CO",
+      "zip": "",
+      "latitude": 40.538138,
+      "longitude": -105.075109,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "881",
+      "city": "Northglenn",
+      "state": "CO",
+      "zip": "",
+      "latitude": 39.913721,
+      "longitude": -104.987653,
+      "source": "delivery_schedule"
+    },
+    {
+      "code": "9844",
+      "city": "Boulder",
+      "state": "CO",
+      "zip": "",
+      "latitude": 40.008399,
+      "longitude": -105.260603,
+      "source": "delivery_schedule"
+    }
+  ],
+  "delivery_windows": {
+    "10": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-07:45",
+        "MON": "16:30 16:30-07:45",
+        "TUE": "16:30 16:30-07:45",
+        "WED": "16:30 16:30-07:45",
+        "THU": "16:30 16:30-07:45",
+        "FRI": "16:30 16:30-07:45",
+        "SAT": "16:30 16:30-07:45"
+      }
+    },
+    "1038": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1045": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1116": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1248": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1267": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1286": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "137": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "139": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1438": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1440": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1446": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1463": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1466": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1479": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1480": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1499": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1532": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1548": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1552": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1554": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1568": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1577": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1578": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1599": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1614": {
+      "FRZ": {
+        "SUN": "11:00 09:00-00:00",
+        "MON": "09:00 09:00-00:00",
+        "TUE": "09:00 09:00-00:00",
+        "WED": "09:00 09:00-00:00",
+        "THU": "09:00 09:00-00:00",
+        "FRI": "09:00 09:00-00:00",
+        "SAT": "09:00 09:00-00:00"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-10:00",
+        "MON": "16:30 16:30-10:00",
+        "TUE": "16:30 16:30-10:00",
+        "WED": "16:30 16:30-10:00",
+        "THU": "16:30 16:30-10:00",
+        "FRI": "16:30 16:30-10:00",
+        "SAT": "16:30 16:30-10:00"
+      }
+    },
+    "1615": {
+      "FRZ": {
+        "SUN": "11:00 09:00-22:00",
+        "MON": "09:00 09:00-23:45",
+        "TUE": "09:00 09:00-23:45",
+        "WED": "09:00 09:00-23:45",
+        "THU": "09:00 09:00-23:45",
+        "FRI": "09:00 09:00-23:45",
+        "SAT": "09:00 09:00-23:45"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1634": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1635": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1644": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1656": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1667": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1681": {
+      "FRZ": {
+        "SUN": "11:00 09:00-06:00",
+        "MON": "09:00 09:00-06:00",
+        "TUE": "09:00 09:00-06:00",
+        "WED": "09:00 09:00-06:00",
+        "THU": "09:00 09:00-06:00",
+        "FRI": "09:00 09:00-06:00",
+        "SAT": "09:00 09:00-06:00"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "17": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1721": {
+      "FRZ": {
+        "SUN": "11:00 16:00-06:59",
+        "MON": "09:00 16:00-06:59",
+        "TUE": "09:00 16:00-06:59",
+        "WED": "09:00 16:00-06:59",
+        "THU": "09:00 16:00-06:59",
+        "FRI": "09:00 16:00-06:59",
+        "SAT": "09:00 16:00-06:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1760": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1791": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1792": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1828": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1873": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1877": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1892": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1928": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1975": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "1998": {
+      "FRZ": {
+        "SUN": "11:00 09:00-22:00",
+        "MON": "09:00 09:00-22:00",
+        "TUE": "09:00 09:00-22:00",
+        "WED": "09:00 09:00-22:00",
+        "THU": "09:00 09:00-22:00",
+        "FRI": "09:00 09:00-22:00",
+        "SAT": "09:00 09:00-22:00"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-10:00",
+        "MON": "16:30 16:30-10:00",
+        "TUE": "16:30 16:30-10:00",
+        "WED": "16:30 16:30-10:00",
+        "THU": "16:30 16:30-10:00",
+        "FRI": "16:30 16:30-10:00",
+        "SAT": "16:30 16:30-10:00"
+      }
+    },
+    "2004": {
+      "FRZ": {
+        "SUN": "11:00 16:00-06:59",
+        "MON": "09:00 16:00-06:59",
+        "TUE": "09:00 16:00-06:59",
+        "WED": "09:00 16:00-06:59",
+        "THU": "09:00 16:00-06:59",
+        "FRI": "09:00 16:00-06:59",
+        "SAT": "09:00 16:00-06:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2246": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "22804": {
+      "FRZ": {
+        "MON": "09:00 +1 08:00-12:00",
+        "TUE": "09:00 +1 08:00-12:00",
+        "WED": "09:00 +1 08:00-12:00",
+        "THU": "09:00 +1 08:00-12:00"
+      },
+      "MIX": {
+        "SUN": "16:30 +1 08:00-12:00",
+        "MON": "16:30 +1 08:00-12:00",
+        "TUE": "16:30 +1 08:00-12:00",
+        "WED": "16:30 +1 08:00-12:00",
+        "THU": "16:30 +1 08:00-12:00"
+      }
+    },
+    "22805": {
+      "FRZ": {
+        "WED": "09:00 +1 10:00-14:00"
+      },
+      "MIX": {
+        "MON": "16:30 +1 10:00-14:00",
+        "WED": "16:30 +1 10:00-14:00",
+        "THU": "16:30 +1 10:00-14:00"
+      }
+    },
+    "22806": {
+      "FRZ": {
+        "TUE": "09:00 +1 10:00-14:00"
+      },
+      "MIX": {
+        "SUN": "16:30 +1 10:00-14:00",
+        "THU": "16:30 +1 12:00-16:00"
+      }
+    },
+    "22807": {
+      "FRZ": {
+        "TUE": "09:00 12:00-16:00"
+      },
+      "MIX": {
+        "SUN": "16:30 +1 12:00-16:00",
+        "TUE": "16:30 +1 12:00-16:00"
+      }
+    },
+    "22809": {
+      "FRZ": {
+        "MON": "09:00 +1 12:00-16:00"
+      }
+    },
+    "22815": {
+      "MIX": {
+        "SUN": "16:30 +1 08:00-18:00",
+        "MON": "16:30 +1 08:00-18:00",
+        "TUE": "16:30 +1 08:00-18:00",
+        "WED": "16:30 +1 08:00-18:00",
+        "THU": "16:30 +1 08:00-18:00"
+      }
+    },
+    "2341": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2342": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "244": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2462": {
+      "FRZ": {
+        "SUN": "11:00 09:00-06:00",
+        "MON": "09:00 09:00-06:00",
+        "TUE": "09:00 09:00-06:00",
+        "WED": "09:00 09:00-06:00",
+        "THU": "09:00 09:00-06:00",
+        "FRI": "09:00 09:00-06:00",
+        "SAT": "09:00 09:00-06:00"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2466": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2469": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2520": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2555": {
+      "FRZ": {
+        "SUN": "11:00 09:00-06:00",
+        "MON": "09:00 09:00-06:00",
+        "TUE": "09:00 09:00-06:00",
+        "WED": "09:00 09:00-06:00",
+        "THU": "09:00 09:00-06:00",
+        "FRI": "09:00 09:00-06:00",
+        "SAT": "09:00 09:00-06:00"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2563": {
+      "FRZ": {
+        "SUN": "11:00 09:00-06:00",
+        "MON": "09:00 09:00-06:00",
+        "TUE": "09:00 09:00-06:00",
+        "WED": "09:00 09:00-06:00",
+        "THU": "09:00 09:00-06:00",
+        "FRI": "09:00 09:00-06:00",
+        "SAT": "09:00 09:00-06:00"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2612": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2624": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2666": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2667": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "27": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2714": {
+      "FRZ": {
+        "SUN": "11:00 09:00-00:00",
+        "MON": "09:00 09:00-00:00",
+        "TUE": "09:00 09:00-00:00",
+        "WED": "09:00 09:00-00:00",
+        "THU": "09:00 09:00-00:00",
+        "FRI": "09:00 09:00-00:00",
+        "SAT": "09:00 09:00-00:00"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2722": {
+      "FRZ": {
+        "SUN": "11:00 09:00-00:00",
+        "MON": "09:00 09:00-00:00",
+        "TUE": "09:00 09:00-00:00",
+        "WED": "09:00 09:00-00:00",
+        "THU": "09:00 09:00-00:00",
+        "FRI": "09:00 09:00-00:00",
+        "SAT": "09:00 09:00-00:00"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2791": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2792": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2810": {
+      "FRZ": {
+        "SUN": "11:00 09:00-06:00",
+        "MON": "09:00 09:00-06:00",
+        "TUE": "09:00 09:00-06:00",
+        "WED": "09:00 09:00-06:00",
+        "THU": "09:00 09:00-06:00",
+        "FRI": "09:00 09:00-06:00",
+        "SAT": "09:00 09:00-06:00"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2812": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2816": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2817": {
+      "FRZ": {
+        "SUN": "11:00 16:00-06:59",
+        "MON": "09:00 16:00-06:59",
+        "TUE": "09:00 16:00-06:59",
+        "WED": "09:00 16:00-06:59",
+        "THU": "09:00 16:00-06:59",
+        "FRI": "09:00 16:00-06:59",
+        "SAT": "09:00 16:00-06:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2824": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2839": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2895": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2910": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2911": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2913": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2915": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2917": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2918": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "2919": {
+      "FRZ": {
+        "SUN": "11:00 09:00-22:00",
+        "MON": "09:00 09:00-22:00",
+        "TUE": "09:00 09:00-22:00",
+        "WED": "09:00 09:00-22:00",
+        "THU": "09:00 09:00-22:00",
+        "FRI": "09:00 09:00-22:00",
+        "SAT": "09:00 09:00-22:00"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "322": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "3399": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "344": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "3723": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "3727": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "3728": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "3729": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "3836": {
+      "FRZ": {
+        "SUN": "11:00 09:00-00:00",
+        "MON": "09:00 09:00-00:00",
+        "TUE": "09:00 09:00-00:00",
+        "WED": "09:00 09:00-00:00",
+        "THU": "09:00 09:00-00:00",
+        "FRI": "09:00 09:00-00:00",
+        "SAT": "09:00 09:00-00:00"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "390": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "4025": {
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "4041": {
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "41": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "4603P": {
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "4604P": {
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "4613": {
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "4613P": {
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "4614": {
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "4614P": {
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "4615P": {
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "4615C": {
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "467": {
+      "FRZ": {
+        "SUN": "11:00 09:00-06:00",
+        "MON": "09:00 09:00-06:00",
+        "TUE": "09:00 09:00-06:00",
+        "WED": "09:00 09:00-06:00",
+        "THU": "09:00 09:00-06:00",
+        "FRI": "09:00 09:00-06:00",
+        "SAT": "09:00 09:00-06:00"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "549": {
+      "FRZ": {
+        "SUN": "11:00 09:00-06:00",
+        "MON": "09:00 09:00-06:00",
+        "TUE": "09:00 09:00-06:00",
+        "WED": "09:00 09:00-06:00",
+        "THU": "09:00 09:00-06:00",
+        "FRI": "09:00 09:00-06:00",
+        "SAT": "09:00 09:00-06:00"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "556": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "557": {
+      "FRZ": {
+        "SUN": "11:00 09:00-06:00",
+        "MON": "09:00 09:00-06:00",
+        "TUE": "09:00 09:00-06:00",
+        "WED": "09:00 09:00-06:00",
+        "THU": "09:00 09:00-06:00",
+        "FRI": "09:00 09:00-06:00",
+        "SAT": "09:00 09:00-06:00"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "581": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "583": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "60": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "617": {
+      "FRZ": {
+        "SUN": "11:00 16:00-06:59",
+        "MON": "09:00 16:00-06:59",
+        "TUE": "09:00 16:00-06:59",
+        "WED": "09:00 16:00-06:59",
+        "THU": "09:00 16:00-06:59",
+        "FRI": "09:00 16:00-06:59",
+        "SAT": "09:00 16:00-06:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "62": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "631": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "637": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "64": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "65": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "66": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "67": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "683": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "722": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "8": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "801": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "803": {
+      "FRZ": {
+        "SUN": "11:00 09:00-00:00",
+        "MON": "09:00 09:00-00:00",
+        "TUE": "09:00 09:00-00:00",
+        "WED": "09:00 09:00-00:00",
+        "THU": "09:00 09:00-00:00",
+        "FRI": "09:00 09:00-00:00",
+        "SAT": "09:00 09:00-00:00"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "804": {
+      "FRZ": {
+        "SUN": "11:00 09:00-22:00",
+        "MON": "09:00 09:00-22:00",
+        "TUE": "09:00 09:00-22:00",
+        "WED": "09:00 09:00-22:00",
+        "THU": "09:00 09:00-22:00",
+        "FRI": "09:00 09:00-22:00",
+        "SAT": "09:00 09:00-22:00"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "812": {
+      "FRZ": {
+        "SUN": "11:00 09:00-00:00",
+        "MON": "09:00 09:00-00:00",
+        "TUE": "09:00 09:00-00:00",
+        "WED": "09:00 09:00-00:00",
+        "THU": "09:00 09:00-00:00",
+        "FRI": "09:00 09:00-00:00",
+        "SAT": "09:00 09:00-00:00"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "816": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "824": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "835": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "836": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "839": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "840": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "841": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "862": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "876": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "879": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "881": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "885": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "892": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "899": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "914": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "920": {
+      "FRZ": {
+        "SUN": "11:00 09:00-23:59",
+        "MON": "09:00 09:00-23:59",
+        "TUE": "09:00 09:00-23:59",
+        "WED": "09:00 09:00-23:59",
+        "THU": "09:00 09:00-23:59",
+        "FRI": "09:00 09:00-23:59",
+        "SAT": "09:00 09:00-23:59"
+      },
+      "GRO": {
+        "SUN": "10:00 10:00-23:59",
+        "MON": "10:00 10:00-23:59",
+        "TUE": "10:00 10:00-23:59",
+        "WED": "10:00 10:00-23:59",
+        "THU": "10:00 10:00-23:59",
+        "FRI": "10:00 10:00-23:59",
+        "SAT": "10:00 10:00-23:59"
+      },
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    },
+    "9844": {
+      "MIX": {
+        "SUN": "16:30 16:30-08:00",
+        "MON": "16:30 16:30-08:00",
+        "TUE": "16:30 16:30-08:00",
+        "WED": "16:30 16:30-08:00",
+        "THU": "16:30 16:30-08:00",
+        "FRI": "16:30 16:30-08:00",
+        "SAT": "16:30 16:30-08:00"
+      }
+    }
+  },
+  "dispatch_sequence": {
+    "SUN": {
+      "day": [
+        "10:30",
+        "10:45",
+        "11:00",
+        "11:15",
+        "11:30",
+        "11:45",
+        "12:00",
+        "12:15",
+        "12:30",
+        "12:45",
+        "13:00",
+        "13:15",
+        "13:30",
+        "13:45",
+        "14:00",
+        "14:15",
+        "14:30",
+        "14:45",
+        "15:00",
+        "15:15",
+        "16:15",
+        "16:30",
+        "17:30"
+      ],
+      "night": [
+        "16:15",
+        "16:30",
+        "16:45",
+        "17:00",
+        "17:15",
+        "17:30",
+        "17:45",
+        "19:00",
+        "19:15",
+        "19:30",
+        "19:45",
+        "20:00",
+        "20:15",
+        "20:30",
+        "20:45",
+        "21:00",
+        "21:15",
+        "21:30",
+        "21:45",
+        "22:00",
+        "22:15",
+        "22:30",
+        "22:45",
+        "23:00",
+        "23:30"
+      ]
+    },
+    "MON": {
+      "day": [
+        "10:15",
+        "10:30",
+        "10:45",
+        "11:00",
+        "11:15",
+        "11:30",
+        "11:45",
+        "12:00",
+        "12:15",
+        "12:30",
+        "12:45",
+        "13:00",
+        "13:15",
+        "13:30",
+        "13:45",
+        "14:00",
+        "14:15",
+        "14:30",
+        "14:45",
+        "15:00",
+        "15:15",
+        "15:30",
+        "15:45",
+        "16:00",
+        "16:15",
+        "16:30",
+        "16:45",
+        "17:00",
+        "17:30"
+      ],
+      "night": [
+        "16:15",
+        "16:30",
+        "16:45",
+        "17:00",
+        "17:15",
+        "17:30",
+        "17:45",
+        "18:00",
+        "18:15",
+        "18:30",
+        "18:45",
+        "19:00",
+        "19:15",
+        "19:30",
+        "19:45",
+        "20:00",
+        "20:15",
+        "20:30",
+        "20:45",
+        "21:00",
+        "21:15",
+        "21:30",
+        "21:45",
+        "22:00",
+        "22:15",
+        "22:30",
+        "22:45",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:30",
+        "23:30",
+        "23:30",
+        "23:30",
+        "23:30"
+      ]
+    },
+    "TUE": {
+      "day": [
+        "10:15",
+        "10:30",
+        "10:45",
+        "11:00",
+        "11:15",
+        "11:30",
+        "11:45",
+        "12:00",
+        "12:30",
+        "12:45",
+        "13:00",
+        "13:15",
+        "13:30",
+        "13:45",
+        "14:00",
+        "14:15",
+        "14:30",
+        "14:45",
+        "15:00",
+        "15:15",
+        "15:30",
+        "15:45",
+        "16:00",
+        "16:15",
+        "16:30",
+        "16:45",
+        "17:30"
+      ],
+      "night": [
+        "16:15",
+        "16:30",
+        "16:45",
+        "17:00",
+        "17:15",
+        "17:30",
+        "17:45",
+        "18:00",
+        "18:15",
+        "18:30",
+        "18:45",
+        "19:00",
+        "19:15",
+        "19:30",
+        "19:45",
+        "20:00",
+        "20:15",
+        "20:30",
+        "20:45",
+        "21:00",
+        "21:15",
+        "21:30",
+        "21:45",
+        "22:00",
+        "22:15",
+        "22:30",
+        "22:45",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:30",
+        "23:30",
+        "23:30"
+      ]
+    },
+    "WED": {
+      "day": [
+        "10:15",
+        "10:30",
+        "10:45",
+        "11:00",
+        "11:15",
+        "11:30",
+        "11:45",
+        "12:00",
+        "12:15",
+        "12:30",
+        "12:45",
+        "13:00",
+        "13:15",
+        "13:30",
+        "13:45",
+        "14:00",
+        "14:15",
+        "14:30",
+        "14:45",
+        "15:00",
+        "15:15",
+        "15:30",
+        "16:30",
+        "17:30"
+      ],
+      "night": [
+        "16:15",
+        "16:30",
+        "16:45",
+        "17:00",
+        "17:15",
+        "17:30",
+        "17:45",
+        "18:00",
+        "18:15",
+        "18:30",
+        "18:45",
+        "19:00",
+        "19:15",
+        "19:30",
+        "19:45",
+        "20:00",
+        "20:15",
+        "20:30",
+        "20:45",
+        "21:00",
+        "21:15",
+        "21:30",
+        "21:45",
+        "22:00",
+        "22:15",
+        "22:30",
+        "22:45",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:30",
+        "23:30",
+        "23:30"
+      ]
+    },
+    "THU": {
+      "day": [
+        "10:15",
+        "10:30",
+        "10:45",
+        "11:00",
+        "11:15",
+        "11:30",
+        "11:45",
+        "12:00",
+        "12:15",
+        "12:30",
+        "12:45",
+        "13:00",
+        "13:15",
+        "13:30",
+        "13:45",
+        "14:00",
+        "14:15",
+        "14:30",
+        "14:45",
+        "15:00",
+        "15:15",
+        "15:30",
+        "15:45",
+        "16:00",
+        "16:15",
+        "16:30",
+        "17:00",
+        "17:30"
+      ],
+      "night": [
+        "16:15",
+        "16:30",
+        "16:45",
+        "17:00",
+        "17:15",
+        "17:30",
+        "17:45",
+        "18:00",
+        "18:15",
+        "18:30",
+        "18:30",
+        "18:45",
+        "19:00",
+        "19:15",
+        "19:30",
+        "19:45",
+        "20:00",
+        "20:15",
+        "20:30",
+        "20:45",
+        "21:00",
+        "21:15",
+        "21:30",
+        "21:45",
+        "22:00",
+        "22:15",
+        "22:30",
+        "22:45",
+        "23:00",
+        "23:30",
+        "23:30",
+        "23:30",
+        "23:30",
+        "23:30"
+      ]
+    },
+    "FRI": {
+      "day": [
+        "10:15",
+        "10:30",
+        "10:45",
+        "11:00",
+        "11:15",
+        "11:30",
+        "11:45",
+        "12:00",
+        "12:15",
+        "12:30",
+        "12:45",
+        "13:00",
+        "13:15",
+        "13:30",
+        "13:45",
+        "14:00",
+        "14:15",
+        "14:30",
+        "14:45",
+        "15:00",
+        "15:15",
+        "15:30",
+        "15:45",
+        "16:00",
+        "16:15",
+        "16:30",
+        "17:00"
+      ],
+      "night": [
+        "16:15",
+        "16:30",
+        "16:45",
+        "17:00",
+        "17:15",
+        "17:30",
+        "17:45",
+        "18:00",
+        "18:15",
+        "18:30",
+        "18:45",
+        "19:00",
+        "19:15",
+        "19:30",
+        "19:45",
+        "20:00",
+        "20:15",
+        "20:30",
+        "20:45",
+        "21:00",
+        "21:15",
+        "21:30",
+        "21:45",
+        "22:00",
+        "22:15",
+        "22:30",
+        "22:45",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:30",
+        "23:30",
+        "23:30",
+        "23:30",
+        "23:30"
+      ]
+    },
+    "SAT": {
+      "day": [
+        "10:15",
+        "10:30",
+        "10:45",
+        "11:00",
+        "11:15",
+        "11:30",
+        "11:45",
+        "12:00",
+        "12:15",
+        "12:30",
+        "12:45",
+        "13:00",
+        "13:15",
+        "13:30",
+        "13:45",
+        "14:00",
+        "14:15",
+        "14:30",
+        "14:45",
+        "15:00",
+        "15:15",
+        "15:30",
+        "15:45",
+        "16:00",
+        "16:30",
+        "17:00"
+      ],
+      "night": [
+        "16:15",
+        "16:30",
+        "16:45",
+        "17:00",
+        "17:15",
+        "17:30",
+        "17:45",
+        "18:00",
+        "18:15",
+        "18:30",
+        "18:45",
+        "19:00",
+        "19:15",
+        "19:30",
+        "19:45",
+        "20:00",
+        "20:15",
+        "20:30",
+        "20:45",
+        "21:00",
+        "22:00",
+        "22:00",
+        "22:00",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:00",
+        "23:30",
+        "23:30",
+        "23:30",
+        "23:33",
+        "23:34",
+        "23:35"
+      ]
+    }
+  }
+}

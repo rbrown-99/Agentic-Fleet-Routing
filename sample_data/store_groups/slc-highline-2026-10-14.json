@@ -1,0 +1,22 @@
+{
+  "policy_version": "slc-highline-2026-10-15",
+  "status": "confirmed",
+  "source": "Acme Fleet Operations reference specification.",
+  "answer": "Acme Fleet Operations reference specification.",
+  "answers_2026_10_15": "Acme Fleet Operations reference specification.",
+  "stores": [
+    "15",
+    "28",
+    "39",
+    "832",
+    "2013",
+    "3433",
+    "4023"
+  ],
+  "stores_source": "Fleet operating policy",
+  "rest_hours": 10,
+  "max_layovers": 2,
+  "sleeper_trucks": true,
+  "pattern": "A layover before the first Highline delivery (day one is driven as far as the hours allow), every delivery and the start of the drive back on day two, a second layover after the last delivery, and the return to SLC on day three. A non-Highline store on the load is delivered before the first layover. A Highline layover has no hotel (sleeper truck) and keeps the meal allowance.",
+  "open_questions": "Whether a driver delivers the first Highline store on the evening of day one when it is within reach, or stops short of it as the pilot does, and whether a sleeper truck changes the cost of a Highline route."
+}

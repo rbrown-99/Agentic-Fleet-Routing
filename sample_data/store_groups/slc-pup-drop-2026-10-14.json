@@ -1,0 +1,19 @@
+{
+  "policy_version": "slc-pup-drop-2026-10-14",
+  "status": "confirmed",
+  "source": "Acme Fleet Operations reference specification.",
+  "answer": "Acme Fleet Operations reference specification.",
+  "state": "MT",
+  "stores": [
+    "2106",
+    "18",
+    "1646",
+    "4040",
+    "3269",
+    "19",
+    "33"
+  ],
+  "max_set_length_ft": 80,
+  "rule": "The store rides the lead trailer and is delivered after every other stop on the route; the pup is empty by then and is left at a staging point before the restricted road.",
+  "not_covered": "The other seven stores on the October 6 list (28, 15, 4012, 2013, 832, 39, 4023) are not in the answer and stay 48/28 sets and single trailers."
+}

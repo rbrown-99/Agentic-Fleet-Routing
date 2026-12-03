@@ -1,0 +1,117 @@
+{
+  "schema_version": "acme.open-questions/v1",
+  "updated": "2026-12-02",
+  "intro": "Capture site-specific operating assumptions, equipment rules, and integration decisions when onboarding a distribution center.",
+  "glossary": [
+    {
+      "term": "LCV",
+      "definition": "Longer Combination Vehicle (e.g., Rocky Mountain doubles or turnpike doubles such as 45+45, 48+28, or 40+40)."
+    },
+    {
+      "term": "Bulkhead",
+      "definition": "Movable insulated partition separating freezer, cooler, and dry zones inside a refrigerated trailer."
+    },
+    {
+      "term": "Relay turn",
+      "definition": "Line-haul exchange where a hub driver swaps trailers at a midpoint meet point with a regional delivery driver."
+    }
+  ],
+  "feedback": {
+    "id": "GENERAL",
+    "title": "General routing feedback",
+    "prompt": "Share route plan feedback, attach sample manifests, or note local operating constraints.",
+    "suggestions": [
+      "A trailer length or weight rule to adjust for a store",
+      "A delivery window or curfew change",
+      "Comparison notes from a dispatch board"
+    ],
+    "topics": [
+      "Plans and routes",
+      "Equipment",
+      "Delivery windows",
+      "Costs",
+      "Other"
+    ]
+  },
+  "importance_order": [
+    "SLC-R01",
+    "DEN-R01",
+    "ALL-R01"
+  ],
+  "questions": [
+    {
+      "id": "SLC-R01",
+      "short_id": "R01",
+      "dc": "slc",
+      "topic": "Relay & Doubles",
+      "title": "Which regional corridors share LCV doubles drivers on peak volume days?",
+      "priority": "important",
+      "status": "open",
+      "question": "When primary corridor doubles drivers are fully assigned, which adjacent regional corridors may share an extra-board LCV driver?",
+      "context": [
+        "Each regional corridor starts from the configured best-case driver schedule by delivery day and commodity.",
+        "Dispatchers can test corridor-sharing pairs directly in Daily Staffing before committing a rule."
+      ],
+      "current_assumption": "Direct doubles sets stay within a single regional corridor unless the dispatcher enables a shared-area pair in Daily Staffing.",
+      "impact": "Sharing adjacent corridors on peak days can consolidate two single-trailer out-and-backs into one LCV set.",
+      "examples": [],
+      "quick_answers": [
+        "Keep corridors separate unless overridden by dispatch.",
+        "Allow adjacent northern corridors to share extra-board LCV drivers."
+      ],
+      "related": [],
+      "merged": [],
+      "source": "Distribution center onboarding checklist"
+    },
+    {
+      "id": "DEN-R01",
+      "short_id": "R02",
+      "dc": "denver",
+      "topic": "Cold Chain & Dock Waves",
+      "title": "Should night Fresh waves hold weekend urban Express orders until Monday morning?",
+      "priority": "helpful",
+      "status": "answered",
+      "question": "Do urban Acme Express micro-fulfillment sites receive weekend Fresh deliveries, or hold for Monday's 08:00 26-foot route?",
+      "context": [
+        "Weekday Fresh orders to Acme Express locations route onto a dedicated 26-foot (700-cube) refrigerated truck departing at 08:00."
+      ],
+      "current_assumption": "Weekday Express orders route on the 08:00 26-foot truck; weekend Express Fresh lines hold automatically for Monday.",
+      "impact": "Keeps 53-foot regional trailers clear of urban micro-fulfillment docks with tight length limits.",
+      "examples": [],
+      "quick_answers": [],
+      "related": [],
+      "merged": [],
+      "source": "Front Range hub operating profile",
+      "recorded_answer": {
+        "answered_by": "Acme Front Range Operations",
+        "answered_on": "2026-12-01",
+        "answer": "Route weekday Express Fresh orders on the 08:00 26-foot truck and hold Friday/Saturday lines for Monday morning.",
+        "applied": "Dedicated 26-foot morning vehicle and automatic weekend holdout active in the Denver profile."
+      }
+    },
+    {
+      "id": "ALL-R01",
+      "short_id": "R03",
+      "dc": "all",
+      "topic": "WMS / TMS Integration",
+      "title": "Which downstream transport should receive approved dispatch manifests?",
+      "priority": "important",
+      "status": "open",
+      "question": "When a dispatcher signs off on a release-ready plan, should the JSON manifest publish to an HTTPS webhook, Service Bus topic, or Blob landing zone?",
+      "context": [
+        "Every optimized session exposes a schema-versioned JSON manifest (/api/runs/{sid}/manifest.json) alongside Excel and PDF driver packs."
+      ],
+      "current_assumption": "Dispatchers download Excel/PDF/JSON artifacts on demand from the workspace.",
+      "impact": "Selects the automated outbound adapter for WMS wave release and carrier tendering.",
+      "examples": [],
+      "quick_answers": [
+        "Publish to Azure Service Bus topic on plan sign-off.",
+        "Write to Azure Blob Storage landing container.",
+        "POST to WMS REST webhook."
+      ],
+      "related": [],
+      "merged": [],
+      "source": "Enterprise integration architecture"
+    }
+  ]
+}
