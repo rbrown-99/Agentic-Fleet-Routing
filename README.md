@@ -3,6 +3,8 @@
 **AI-assisted multi-stop cold-chain fleet routing, deterministic OR-Tools vehicle optimization, commercial truck road matrices, and interactive dispatcher Copilot on Microsoft Azure.**
 
 > **100% Synthetic Reference Accelerator:** All distribution centers, store names (*Acme Market*, *Acme Fresh*, *Acme Express*), addresses, order boards, and driver schedules in this repository are synthetic demonstration datasets.
+>
+> **Executive Handout:** Download the 4-page printable architecture brief: [`docs/Agentic-Fleet-Routing-Overview.pdf`](docs/Agentic-Fleet-Routing-Overview.pdf) (regenerated via `python scripts/build_solution_overview_pdf.py`).
 
 ---
 
