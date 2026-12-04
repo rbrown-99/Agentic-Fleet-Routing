@@ -158,13 +158,13 @@ def build_html() -> str:
     <div class="banner-top">
       <div class="bkicker">MICROSOFT FOUNDRY &amp; AZURE &middot; SUPPLY CHAIN SOLUTION ACCELERATOR</div>
       <div class="bpills">
-        <span class="bpill g">LIVE TRUCK ROADS</span>
-        <span class="bpill g">0 COMPLIANCE VIOLATIONS</span>
+        <span class="bpill g">MICROSOFT FOUNDRY</span>
+        <span class="bpill g">REAL TRUCK ROADS</span>
         <span class="bpill">OPEN STARTER REPO</span>
       </div>
     </div>
     <h1>Agentic Fleet Routing on Microsoft Foundry &amp; Azure</h1>
-    <p>Refrigerated &amp; multi-stop fleet routing accelerator pairing <b>Microsoft Foundry AI agents</b> with <b>Google OR-Tools</b> and <b>Azure Maps commercial truck routing</b> — proven against legacy routing software on real truck roads and ready to deploy with built-in Guided Demo and synthetic boards.</p>
+    <p>Microsoft's repeatable AI fleet-routing solution for Retail &amp; Consumer Goods — combining <b>Microsoft Foundry AI agents</b>, <b>Google OR-Tools optimization</b>, and <b>Azure Maps commercial truck routing</b> to cut operating cost, highway miles, and split deliveries while keeping dispatchers in full control.</p>
   </div>
 
   <div class="kpi-strip">
@@ -181,12 +181,12 @@ def build_html() -> str:
     <div class="kbox green">
       <div class="kv">{MINUS}13% to {MINUS}21%</div>
       <div class="kl">Fewer Store Stops</div>
-      <div class="ks">Split stores cut 56&rarr;25; 0 late</div>
+      <div class="ks">Far fewer split drops &middot; zero late</div>
     </div>
     <div class="kbox">
-      <div class="kv">2 Agents</div>
-      <div class="kl">16 Routing Tools</div>
-      <div class="ks">Copilot + Solution Agent on Foundry</div>
+      <div class="kv">2 AI Agents</div>
+      <div class="kl">Foundry + MCP Tools</div>
+      <div class="ks">Dispatcher Copilot &amp; Solution Q&amp;A</div>
     </div>
     <div class="kbox">
       <div class="kv">$0 Re-Plan</div>
@@ -212,25 +212,25 @@ def build_html() -> str:
           <tr><td>DC West &middot; 3 Separate Test Days</td><td>89 = 89</td><td>{MINUS}7.6%</td><td>{MINUS}14%</td><td><span class="badge-g">{MINUS}8.3% ({MINUS}6.0% strict)</span></td></tr>
           <tr><td>DC Mountain &middot; 6 Multi-State Relay Days</td><td>127 = 127</td><td>{MINUS}257 best</td><td>0 viols</td><td><span class="badge-b">+0.98% ({MINUS}2.1% best)</span></td></tr>
         </table>
-        <p style="font-size:8.6px;color:#526273;margin-top:3px">*Under strict standard trailer capacity, legacy plans manually overloaded 36 DC West trailers (+10 compliant trucks); cutting split deliveries still finishes cheaper. DC Mountain runs <b>101 vs. 102 routes</b> on 5 standard-staffing days with zero violations.</p>
+        <p style="font-size:8.6px;color:#526273;margin-top:3px">*Under strict standard trailer capacity, legacy plans manually overloaded dozens of trailers; cutting split deliveries still finishes cheaper. DC Mountain matches route count with zero compliance violations.</p>
       </div>
 
       <div class="box">
         <h2>3. Target Fit &amp; Dispatcher Ergonomics <span>Built for real shift teams</span></h2>
         <ul>
-          <li><b>Ideal fleets:</b> Grocery, food-service, beverage/bottlers, bakery/dairy, and retail/CPG organizations operating <b>private or dedicated fleets</b> (&ge;20 routes/day/DC).</li>
+          <li><b>Ideal fleets:</b> Grocery, food-service, beverage/bottlers, bakery/dairy, and retail/CPG organizations that <b>own or directly dispatch private/dedicated fleets</b> (&ge;20 routes/day/DC).</li>
           <li><b>Operational fit:</b> Multi-temperature compartments, urban curfews, mountain weight limits, double trailers, hub-and-spoke driver relays, and daily staffing limits.</li>
           <li><b>Router in command:</b> Sub-second drag-and-drop stop moves, pallet/cube order splits, warehouse over-capacity sign-off (never bypassing legal axle weight), and 20-step Undo/Reset.</li>
         </ul>
       </div>
 
       <div class="box" style="flex:1">
-        <h2>4. Rapid 4-Step Pilot Path <span>Zero ERP integration to prove ROI</span></h2>
+        <h2>4. Rapid 4-Step Pilot Path <span>Demo &rarr; pilot build &rarr; multi-DC scale</span></h2>
         <div class="steps">
-          <div class="step"><div class="st">1. 15-Min Guided Demo</div><div class="sd">Run the self-driving Demo tab or 5 built-in synthetic boards directly from <b>Agentic-Fleet-Routing</b>.</div></div>
-          <div class="step"><div class="st">2. 2-Week Shadow Benchmark</div><div class="sd">Ingest Excel order boards + store rules, solve on live Azure Maps matrices, and score against incumbent TMS.</div></div>
-          <div class="step"><div class="st">3. Dispatcher Copilot Pilot</div><div class="sd">Put routers hands-on with Foundry what-if scenarios, drag/split tuning, and policy validation across live shifts.</div></div>
-          <div class="step"><div class="st">4. Multi-DC Production Scale</div><div class="sd">Deploy in customer-owned private landing zone with Entra ID SSO, WMS/ERP/TMS feeds, and per-DC JSON profiles.</div></div>
+          <div class="step"><div class="st">1. Demo &amp; Discovery (15 min)</div><div class="sd">Confirm fleet ownership &amp; routing constraints; run the Guided Demo and share the public starter repo &amp; benchmark decks.</div></div>
+          <div class="step"><div class="st">2. Build &amp; Configure Pilot (2&ndash;4 wks)</div><div class="sd">Deploy the starter accelerator in Azure, ingest sample Excel order boards, and encode the DC's trailer, hours, relay &amp; store rules.</div></div>
+          <div class="step"><div class="st">3. Shadow Run &amp; Benchmark (2 wks)</div><div class="sd">Run live Azure Maps solves side-by-side against current routes with dispatchers testing Copilot what-ifs &amp; manual edits to prove ROI.</div></div>
+          <div class="step"><div class="st">4. Multi-DC Production Scale</div><div class="sd">Deploy in customer-owned private landing zone with Entra ID SSO, live WMS/ERP/TMS feeds, and per-DC rule profiles.</div></div>
         </div>
         <div style="margin-top:8px;padding:7px 9px;background:#0F2942;color:#EAF4FF;border-radius:5px;font-size:8.9px;line-height:1.35">
           <div style="font:700 8.2px Bahnschrift,'Segoe UI',sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:#6AE3EE;margin-bottom:2px">15-Minute Live Demo Flow (Built-In Synthetic Data)</div>
@@ -261,21 +261,21 @@ def build_html() -> str:
       </div>
 
       <div class="box">
-        <h2>7. Top 4 Discovery Questions <span>Start the conversation</span></h2>
+        <h2>7. Top 4 Discovery Questions <span>Fast qualification</span></h2>
         <ol>
-          <li>How many hours per shift do routers spend hand-editing TMS routes or spreadsheets for cube, curfews, bulkheads, or driver limits?</li>
-          <li>How often are stores split across multiple trucks — and what does each unnecessary delivery cost in driver and dock time?</li>
-          <li>When dispatchers ask <i>"what if we add 1 relay driver or widen a window?"</i>, can your TMS answer in 30s on real truck roads?</li>
-          <li>Would a 2-week shadow benchmark on last week's Excel boards — with zero ERP integration — prove ROI quickly?</li>
+          <li><b>Fleet ownership:</b> Do you own or directly dispatch your own trucks and drivers out of regional DCs (vs. fully outsourced 3PL)?</li>
+          <li><b>Current routing &amp; pain:</b> What software or spreadsheets build daily routes today, and where do routers spend the most time fixing loads (refrigerated zones, curfews, store windows)?</li>
+          <li><b>Long-haul &amp; rules:</b> Do you run double trailers, driver relays, layovers, or tight federal hours-of-service &amp; weight limits across states?</li>
+          <li><b>Fast proof:</b> Could your team share one sample week of Excel order sheets and store rules for a side-by-side pilot benchmark?</li>
         </ol>
       </div>
 
       <div class="box" style="flex:1">
-        <h2>8. Companion Repository Assets <span>100% synthetic &amp; shareable</span></h2>
+        <h2>8. Public Starter Repo &amp; Assets <span>100% synthetic &amp; shareable</span></h2>
         <ul>
-          <li><b>Starter Repository:</b> <code>Agentic-Fleet-Routing</code> (FastAPI + OR-Tools + React UI + 16 FastMCP tools + Bicep IaC + 5 synthetic boards).</li>
+          <li><b>Public GitHub Repo:</b> <a href="https://github.com/rbrown-99/Agentic-Fleet-Routing" style="color:#005A9E;font-weight:700;text-decoration:none">https://github.com/rbrown-99/Agentic-Fleet-Routing</a> (FastAPI + OR-Tools + React UI + MCP + Bicep IaC + 5 synthetic boards).</li>
           <li><b>Equal-Cap Benchmark Deck:</b> <code>docs/ACME-Equal-Cap-Fleet-Benchmark.pdf</code> (13 slides: <code>-5.5%</code> to <code>-8.9%</code>, test days &amp; capacity curve).</li>
-          <li><b>Dual-DC Benchmark &amp; Architecture:</b> <code>docs/ACME-Fleet-Routing-Benchmark.pdf</code> (13 slides) + <code>docs/Agentic-Fleet-Routing-Overview.pdf</code> (4-page brief).</li>
+          <li><b>Dual-DC Benchmark &amp; Overview:</b> <code>docs/ACME-Fleet-Routing-Benchmark.pdf</code> (13 slides) + <code>docs/Agentic-Fleet-Routing-Overview.pdf</code> (4-page brief).</li>
         </ul>
       </div>
     </div>
