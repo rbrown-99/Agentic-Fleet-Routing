@@ -61,9 +61,10 @@ html, body { margin: 0; padding: 0; background: #FFFFFF; font-family: "Segoe UI"
 .kbox .kl { font: 700 8.4px "Bahnschrift", "Segoe UI", sans-serif; letter-spacing: .7px; text-transform: uppercase; color: #005A9E; margin-top: 2px; white-space: nowrap; }
 .kbox .ks { font: 400 8.6px/1.2 "Segoe UI", sans-serif; color: #526273; margin-top: 2px; }
 
-.main { flex: 1; padding: 8px 20px 7px; display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 10px; min-height: 0; overflow: hidden; }
-.col { display: flex; flex-direction: column; gap: 6px; min-height: 0; }
-.box { background: #FFFFFF; border: 1px solid #DCE5F0; border-radius: 6px; padding: 7.5px 10px; box-shadow: 0 1px 3px rgba(15, 41, 66, .04); }
+.main { flex: 1; padding: 8px 20px 7px; display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: 10px; min-height: 0; overflow: hidden; }
+.col { display: flex; flex-direction: column; gap: 6px; min-height: 0; min-width: 0; }
+.box { background: #FFFFFF; border: 1px solid #DCE5F0; border-radius: 6px; padding: 7.5px 10px; box-shadow: 0 1px 3px rgba(15, 41, 66, .04); min-width: 0; overflow-wrap: break-word; }
+.box a { overflow-wrap: anywhere; word-break: break-word; }
 .box h2 {
   font: 800 9.8px "Bahnschrift", "Segoe UI", sans-serif; letter-spacing: 1.1px; text-transform: uppercase;
   color: #005A9E; margin: 0 0 4.5px; padding-bottom: 3px; border-bottom: 1.5px solid #E8EFF7;
@@ -76,18 +77,18 @@ html, body { margin: 0; padding: 0; background: #FFFFFF; font-family: "Segoe UI"
 .box li { font: 400 9.2px/1.3 "Segoe UI", sans-serif; margin-bottom: 2.5px; color: #1E293B; }
 .box li:last-child { margin-bottom: 0; }
 
-table.bench { width: 100%; border-collapse: collapse; font-size: 9px; margin-top: 1px; }
+table.bench { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 8.3px; margin-top: 1px; }
 table.bench th {
-  background: #0F2942; color: #FFFFFF; font: 700 8px "Bahnschrift", "Segoe UI", sans-serif;
-  letter-spacing: .6px; text-transform: uppercase; padding: 4px 5px; text-align: right; white-space: nowrap;
+  background: #0F2942; color: #FFFFFF; font: 700 7.5px "Bahnschrift", "Segoe UI", sans-serif;
+  letter-spacing: .45px; text-transform: uppercase; padding: 4px 3.5px; text-align: right; white-space: nowrap; overflow: hidden;
 }
 table.bench th:first-child { text-align: left; border-radius: 4px 0 0 0; }
 table.bench th:last-child { border-radius: 0 4px 0 0; }
-table.bench td { padding: 3.5px 5px; border-bottom: 1px solid #E6EDF5; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
-table.bench td:first-child { text-align: left; font-weight: 600; color: #0F2942; white-space: normal; }
+table.bench td { padding: 3.5px 3.5px; border-bottom: 1px solid #E6EDF5; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; }
+table.bench td:first-child { text-align: left; font-weight: 600; color: #0F2942; white-space: normal; line-height: 1.18; }
 table.bench tr:last-child td { border-bottom: 0; }
-.badge-g { display: inline-block; background: #DCFCE7; color: #0B6B3D; font-weight: 800; padding: 1px 5px; border-radius: 99px; font-size: 8.6px; }
-.badge-b { display: inline-block; background: #E0F2FE; color: #0369A1; font-weight: 800; padding: 1px 5px; border-radius: 99px; font-size: 8.6px; }
+.badge-g { display: inline-block; background: #DCFCE7; color: #0B6B3D; font-weight: 800; padding: 1px 4px; border-radius: 99px; font-size: 7.9px; }
+.badge-b { display: inline-block; background: #E0F2FE; color: #0369A1; font-weight: 800; padding: 1px 4px; border-radius: 99px; font-size: 7.9px; }
 
 .steps { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; margin-top: 2px; }
 .step { background: #F4F8FC; border: 1px solid #DCE7F3; border-left: 3px solid #0078D4; border-radius: 5px; padding: 5px 7px; }
@@ -135,8 +136,8 @@ def arch_svg() -> str:
     <text x="117.5" y="24" text-anchor="middle" font-size="6.9" fill="#334155">Truck Roads</text>
 
     <rect x="161" width="77" height="31" rx="4" fill="#F1F6FC" stroke="#0078D4"/>
-    <text x="199.5" y="13.5" text-anchor="middle" font-size="7.8" font-weight="800" fill="#0F2942">3. OR-Tools</text>
-    <text x="199.5" y="24" text-anchor="middle" font-size="6.9" fill="#334155">4–8x Optimize</text>
+    <text x="199.5" y="13.5" text-anchor="middle" font-size="7.8" font-weight="800" fill="#0F2942">3. Open-Source OR</text>
+    <text x="199.5" y="24" text-anchor="middle" font-size="6.9" fill="#334155">Python Solver</text>
 
     <rect x="243" width="71" height="31" rx="4" fill="#ECFDF5" stroke="#0B7A45"/>
     <text x="278.5" y="13.5" text-anchor="middle" font-size="7.8" font-weight="800" fill="#065F46">4. Validate</text>
@@ -164,7 +165,7 @@ def build_html() -> str:
       </div>
     </div>
     <h1>Agentic Fleet Routing on Microsoft Foundry &amp; Azure</h1>
-    <p>Microsoft's repeatable AI fleet-routing solution for Retail &amp; Consumer Goods — combining <b>Microsoft Foundry AI agents</b>, <b>Google OR-Tools optimization</b>, and <b>Azure Maps commercial truck routing</b> to cut operating cost, highway miles, and split deliveries while keeping dispatchers in full control.</p>
+    <p>Microsoft's repeatable AI fleet-routing solution for Retail &amp; Consumer Goods — combining <b>Microsoft Foundry AI agents</b>, <b>Python + open-source operations research tools</b>, and <b>Azure Maps commercial truck routing</b> to cut operating cost, highway miles, and split deliveries while keeping dispatchers in full control.</p>
   </div>
 
   <div class="kpi-strip">
@@ -205,12 +206,13 @@ def build_html() -> str:
       <div class="box">
         <h2>2. Measured Live Azure Maps Benchmarks <span>Two multi-DC networks</span></h2>
         <table class="bench">
-          <tr><th>Anonymized Benchmark (Same Road Matrix)</th><th>Routes</th><th>Miles</th><th>Stops</th><th>Cost vs. Legacy</th></tr>
-          <tr><td>DC West &middot; 6 Single-Batch (equal limits)</td><td>135 = 135</td><td>{MINUS}4.0%</td><td>{MINUS}13%</td><td><span class="badge-g">{MINUS}5.6%</span></td></tr>
-          <tr><td>DC West &middot; 4 Combined Batches (equal)</td><td>143 vs 144</td><td>{MINUS}4.4%</td><td>{MINUS}21%</td><td><span class="badge-g">{MINUS}8.9%</span></td></tr>
-          <tr><td>DC West &middot; Strict Capacity (0 overloaded)</td><td>145 vs 135*</td><td>Matched</td><td>{MINUS}13%</td><td><span class="badge-g">{MINUS}0.3% / {MINUS}1.4%</span></td></tr>
-          <tr><td>DC West &middot; 3 Separate Test Days</td><td>89 = 89</td><td>{MINUS}7.6%</td><td>{MINUS}14%</td><td><span class="badge-g">{MINUS}8.3% ({MINUS}6.0% strict)</span></td></tr>
-          <tr><td>DC Mountain &middot; 6 Multi-State Relay Days</td><td>127 = 127</td><td>{MINUS}257 best</td><td>0 viols</td><td><span class="badge-b">+0.98% ({MINUS}2.1% best)</span></td></tr>
+          <colgroup><col style="width:40%"><col style="width:14%"><col style="width:12%"><col style="width:10%"><col style="width:24%"></colgroup>
+          <tr><th>Benchmark (Same Roads)</th><th>Routes</th><th>Miles</th><th>Stops</th><th>Cost vs. Legacy</th></tr>
+          <tr><td>DC West &middot; 6 Single-Batch (equal)</td><td>135 = 135</td><td>{MINUS}4.0%</td><td>{MINUS}13%</td><td><span class="badge-g">{MINUS}5.6%</span></td></tr>
+          <tr><td>DC West &middot; 4 Combined (equal)</td><td>143 vs 144</td><td>{MINUS}4.4%</td><td>{MINUS}21%</td><td><span class="badge-g">{MINUS}8.9%</span></td></tr>
+          <tr><td>DC West &middot; Strict Cap (0 over)</td><td>145 vs 135*</td><td>Matched</td><td>{MINUS}13%</td><td><span class="badge-g">{MINUS}0.3% / {MINUS}1.4%</span></td></tr>
+          <tr><td>DC West &middot; 3 Separate Test Days</td><td>89 = 89</td><td>{MINUS}7.6%</td><td>{MINUS}14%</td><td><span class="badge-g">{MINUS}8.3% ({MINUS}6% strict)</span></td></tr>
+          <tr><td>DC Mountain &middot; 6 Relay Days</td><td>127 = 127</td><td>{MINUS}257 mi</td><td>0 viols</td><td><span class="badge-b">+0.98% ({MINUS}2.1% best)</span></td></tr>
         </table>
         <p style="font-size:8.6px;color:#526273;margin-top:3px">*Under strict standard trailer capacity, legacy plans manually overloaded dozens of trailers; cutting split deliveries still finishes cheaper. DC Mountain matches route count with zero compliance violations.</p>
       </div>
@@ -234,10 +236,10 @@ def build_html() -> str:
         </div>
         <div style="margin-top:8px;padding:7px 9px;background:#0F2942;color:#EAF4FF;border-radius:5px;font-size:8.9px;line-height:1.35">
           <div style="font:700 8.2px Bahnschrift,'Segoe UI',sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:#6AE3EE;margin-bottom:2px">15-Minute Live Demo Flow (Built-In Synthetic Data)</div>
-          <b>1.</b> Guided Demo &rarr; <b>2.</b> Solve 1 synthetic Excel board &rarr; <b>3.</b> Inspect map &amp; KPIs &rarr; <b>4.</b> Drag/split a stop with warehouse sign-off &rarr; <b>5.</b> Ask Routing Copilot a staffing what-if &rarr; <b>6.</b> Ask Routing Solution Agent how OR-Tools &amp; Azure Maps work.
+          <b>1.</b> Guided Demo &rarr; <b>2.</b> Solve 1 synthetic Excel board &rarr; <b>3.</b> Inspect map &amp; KPIs &rarr; <b>4.</b> Drag/split a stop with warehouse sign-off &rarr; <b>5.</b> Ask Routing Copilot a staffing what-if &rarr; <b>6.</b> Ask Routing Solution Agent how the solver &amp; Azure Maps work.
         </div>
         <div style="margin-top:6px;padding:6px 9px;background:#EAF5FF;border:1px solid #B6D7F2;border-radius:5px;font-size:8.8px;line-height:1.32;color:#0F2942">
-          <b>Why &ldquo;Agents Wrapping Math&rdquo; Beats Legacy TMS:</b> Deterministic Google OR-Tools + Python enforce hard safety, hours, and axle compliance while Microsoft Foundry unlocks plain-English what-ifs, <b>5.6%&ndash;8.9%</b> lower cost, and <b>4.0%&ndash;7.6%</b> fewer miles.
+          <b>Why &ldquo;Agents Wrapping Math&rdquo; Beats Legacy TMS:</b> Deterministic Python + open-source operations research tools enforce hard safety, hours, and axle compliance while Microsoft Foundry unlocks plain-English what-ifs, <b>5.6%&ndash;8.9%</b> lower cost, and <b>4.0%&ndash;7.6%</b> fewer miles.
         </div>
       </div>
     </div>
@@ -246,7 +248,7 @@ def build_html() -> str:
       <div class="box">
         <h2>5. Foundry Architecture <span>Zero-hallucination core</span></h2>
         {arch_svg()}
-        <p style="margin-top:3px"><b>Auditable by design:</b> The AI <i>never</i> guesses miles, drive times, weights, or safety compliance. Deterministic Google OR-Tools + Python enforce every route limit (<code>VIOLATION</code> vs. <code>WARNING</code>); Microsoft Foundry agents orchestrate tools and explain tradeoffs in plain English.</p>
+        <p style="margin-top:3px"><b>Auditable by design:</b> The AI <i>never</i> guesses miles, drive times, weights, or safety compliance. Deterministic Python + open-source operations research tools enforce every route limit (<code>VIOLATION</code> vs. <code>WARNING</code>); Microsoft Foundry agents orchestrate tools and explain tradeoffs in plain English.</p>
       </div>
 
       <div class="box">
@@ -254,7 +256,7 @@ def build_html() -> str:
         <div class="az-grid">
           <div class="az-item"><b>Microsoft Foundry</b>Managed LLM deployment, agent tracing, evaluations, content safety &amp; Entra RBAC.</div>
           <div class="az-item"><b>Azure Maps Truck API</b>Commercial N&times;N truck matrices &amp; certified highway polylines (7-day Redis cache).</div>
-          <div class="az-item"><b>Azure Container Apps</b>4-vCPU / 8 GiB parallel multi-start OR-Tools solver + FastAPI + in-process FastMCP.</div>
+          <div class="az-item"><b>Azure Container Apps</b>4-vCPU / 8 GiB parallel multi-start Python + OR solver + FastAPI + in-process FastMCP.</div>
           <div class="az-item"><b>Redis + Cosmos + Private Link</b>Hot session/matrix cache, optional run history, Key Vault, Blob &amp; Private Endpoints.</div>
         </div>
         <p style="margin-top:3.5px;font-size:8.6px;color:#475569"><b>Optional expansion:</b> Microsoft Fabric / OneLake for fleet KPI analytics, Service Bus / Logic Apps for WMS/TMS integration, Front Door WAF.</p>
@@ -273,7 +275,7 @@ def build_html() -> str:
       <div class="box" style="flex:1">
         <h2>8. Public Starter Repo &amp; Assets <span>100% synthetic &amp; shareable</span></h2>
         <ul>
-          <li><b>Public GitHub Repo:</b> <a href="https://github.com/rbrown-99/Agentic-Fleet-Routing" style="color:#005A9E;font-weight:700;text-decoration:none">https://github.com/rbrown-99/Agentic-Fleet-Routing</a> (FastAPI + OR-Tools + React UI + MCP + Bicep IaC + 5 synthetic boards).</li>
+          <li><b>Public GitHub Repo:</b> <a href="https://github.com/rbrown-99/Agentic-Fleet-Routing" style="color:#005A9E;font-weight:700;text-decoration:none">github.com/rbrown-99/Agentic-Fleet-Routing</a> (FastAPI + Python OR solver + React UI + MCP + Bicep IaC + 5 synthetic boards).</li>
           <li><b>Equal-Cap Benchmark Deck:</b> <code>docs/ACME-Equal-Cap-Fleet-Benchmark.pdf</code> (13 slides: <code>-5.5%</code> to <code>-8.9%</code>, test days &amp; capacity curve).</li>
           <li><b>Dual-DC Benchmark &amp; Overview:</b> <code>docs/ACME-Fleet-Routing-Benchmark.pdf</code> (13 slides) + <code>docs/Agentic-Fleet-Routing-Overview.pdf</code> (4-page brief).</li>
         </ul>
@@ -282,7 +284,7 @@ def build_html() -> str:
   </div>
 
   <div class="foot">
-    <span><b>Agentic Fleet Routing</b> &middot; Microsoft Foundry + Google OR-Tools + Azure Maps &middot; 100% Synthetic Accelerator</span>
+    <span><b>Agentic Fleet Routing</b> &middot; Microsoft Foundry + Open-Source Operations Research + Azure Maps &middot; 100% Synthetic Accelerator</span>
     <span><b>Externally Shareable Executive Brief</b></span>
   </div>
 </div>
