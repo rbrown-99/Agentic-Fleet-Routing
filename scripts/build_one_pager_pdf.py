@@ -132,15 +132,15 @@ def arch_svg() -> str:
 
     <rect x="79" width="77" height="31" rx="4" fill="#EBF5FF" stroke="#0078D4"/>
     <text x="117.5" y="13.5" text-anchor="middle" font-size="7.8" font-weight="800" fill="#004E8C">2. Azure Maps</text>
-    <text x="117.5" y="24" text-anchor="middle" font-size="6.9" fill="#334155">Truck Matrix</text>
+    <text x="117.5" y="24" text-anchor="middle" font-size="6.9" fill="#334155">Truck Roads</text>
 
     <rect x="161" width="77" height="31" rx="4" fill="#F1F6FC" stroke="#0078D4"/>
     <text x="199.5" y="13.5" text-anchor="middle" font-size="7.8" font-weight="800" fill="#0F2942">3. OR-Tools</text>
-    <text x="199.5" y="24" text-anchor="middle" font-size="6.9" fill="#334155">4–8x CVRPTW</text>
+    <text x="199.5" y="24" text-anchor="middle" font-size="6.9" fill="#334155">4–8x Optimize</text>
 
     <rect x="243" width="71" height="31" rx="4" fill="#ECFDF5" stroke="#0B7A45"/>
     <text x="278.5" y="13.5" text-anchor="middle" font-size="7.8" font-weight="800" fill="#065F46">4. Validate</text>
-    <text x="278.5" y="24" text-anchor="middle" font-size="6.9" fill="#065F46">LCV · HOS · UI</text>
+    <text x="278.5" y="24" text-anchor="middle" font-size="6.9" fill="#065F46">Safety · Rules</text>
   </g>
 
   <rect x="1" y="128" width="338" height="27" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
@@ -164,34 +164,34 @@ def build_html() -> str:
       </div>
     </div>
     <h1>Agentic Fleet Routing on Microsoft Foundry &amp; Azure</h1>
-    <p>Cold-chain &amp; multi-stop fleet optimization pairing <b>Microsoft Foundry AI agents</b> with <b>Google OR-Tools CVRPTW</b> and <b>Azure Maps commercial truck routing</b> — proven against legacy TMS on live road matrices and ready to deploy with built-in Guided Demo and synthetic boards.</p>
+    <p>Refrigerated &amp; multi-stop fleet routing accelerator pairing <b>Microsoft Foundry AI agents</b> with <b>Google OR-Tools</b> and <b>Azure Maps commercial truck routing</b> — proven against legacy routing software on real truck roads and ready to deploy with built-in Guided Demo and synthetic boards.</p>
   </div>
 
   <div class="kpi-strip">
     <div class="kbox green">
       <div class="kv">5.6%&ndash;8.9%</div>
-      <div class="kl">Live Cost vs. Legacy</div>
-      <div class="ks">Matched cube; {MINUS}8.3% unseen days</div>
+      <div class="kl">Lower Route Cost</div>
+      <div class="ks">Equal trailer limits ({MINUS}8.3% test days)</div>
     </div>
     <div class="kbox green">
-      <div class="kv">{MINUS}13% to {MINUS}20%</div>
-      <div class="kl">Fewer Store Drops</div>
+      <div class="kv">{MINUS}4.0% to {MINUS}7.6%</div>
+      <div class="kl">Fewer Highway Miles</div>
+      <div class="ks">Live truck roads &amp; separate test days</div>
+    </div>
+    <div class="kbox green">
+      <div class="kv">{MINUS}13% to {MINUS}21%</div>
+      <div class="kl">Fewer Store Stops</div>
       <div class="ks">Split stores cut 56&rarr;25; 0 late</div>
-    </div>
-    <div class="kbox green">
-      <div class="kv">127 = 127</div>
-      <div class="kl">6-Board LCV Parity</div>
-      <div class="ks">Multi-state doubles/relays; 0 viols</div>
     </div>
     <div class="kbox">
       <div class="kv">2 Agents</div>
-      <div class="kl">16 FastMCP Tools</div>
+      <div class="kl">16 Routing Tools</div>
       <div class="ks">Copilot + Solution Agent on Foundry</div>
     </div>
     <div class="kbox">
       <div class="kv">$0 Re-Plan</div>
       <div class="kl">7-Day Redis Cache</div>
-      <div class="ks">Instant staffing &amp; cube what-ifs</div>
+      <div class="ks">Instant staffing &amp; load what-ifs</div>
     </div>
   </div>
 
@@ -199,28 +199,28 @@ def build_html() -> str:
     <div class="col">
       <div class="box">
         <h2>1. The Supply Chain Challenge <span>Why fleets outgrow legacy TMS</span></h2>
-        <p>Grocery, beverage, food-service, and CPG distributors plan <b>100&ndash;150+ daily routes per DC</b> across perishable and dry fleets. Legacy TMS tools struggle with multi-temp bulkheads, LCV doubles (<code>45+45</code>, <code>48+28</code>, <code>40+40</code>), satellite relay yards, DOT Hours of Service, store curfews, and daily rosters — pushing planners into hours of brittle spreadsheet overrides.</p>
+        <p>Grocery, beverage, food-service, and CPG distributors plan <b>100&ndash;150+ daily routes per DC</b> across refrigerated and dry fleets. Legacy routing tools struggle with multi-temperature zones, double trailers, long-haul driver relays, federal hours-of-service rules, store curfews, and daily rosters — pushing planners into hours of brittle spreadsheet overrides.</p>
       </div>
 
       <div class="box">
         <h2>2. Measured Live Azure Maps Benchmarks <span>Two multi-DC networks</span></h2>
         <table class="bench">
-          <tr><th>Anonymized Benchmark (Same Road Matrix)</th><th>Routes</th><th>Stops</th><th>Cost vs. Legacy</th><th>Viols</th></tr>
-          <tr><td>DC West &middot; 6 Single-Batch (matched 1,960)</td><td>135 = 135</td><td>{MINUS}13%</td><td><span class="badge-g">{MINUS}5.6%</span></td><td>0</td></tr>
-          <tr><td>DC West &middot; 4 Two-Batch (matched 1,960)</td><td>143 vs 144</td><td>{MINUS}20%</td><td><span class="badge-g">{MINUS}8.9%</span></td><td>0</td></tr>
-          <tr><td>DC West &middot; Strict 1,850 Cap (0 &gt;cap)</td><td>145 vs 135*</td><td>{MINUS}13%</td><td><span class="badge-g">{MINUS}0.3% / {MINUS}1.4%</span></td><td>0</td></tr>
-          <tr><td>DC West &middot; 3 Unseen Holdout Days</td><td>89 = 89</td><td>{MINUS}14%</td><td><span class="badge-g">{MINUS}8.3% ({MINUS}6.0%@1850)</span></td><td>0</td></tr>
-          <tr><td>DC Mountain &middot; 6 Multi-State LCV Boards</td><td>127 = 127</td><td>Matched</td><td><span class="badge-b">+0.98% ({MINUS}2.1% best)</span></td><td>0</td></tr>
+          <tr><th>Anonymized Benchmark (Same Road Matrix)</th><th>Routes</th><th>Miles</th><th>Stops</th><th>Cost vs. Legacy</th></tr>
+          <tr><td>DC West &middot; 6 Single-Batch (equal limits)</td><td>135 = 135</td><td>{MINUS}4.0%</td><td>{MINUS}13%</td><td><span class="badge-g">{MINUS}5.6%</span></td></tr>
+          <tr><td>DC West &middot; 4 Combined Batches (equal)</td><td>143 vs 144</td><td>{MINUS}4.4%</td><td>{MINUS}21%</td><td><span class="badge-g">{MINUS}8.9%</span></td></tr>
+          <tr><td>DC West &middot; Strict Capacity (0 overloaded)</td><td>145 vs 135*</td><td>Matched</td><td>{MINUS}13%</td><td><span class="badge-g">{MINUS}0.3% / {MINUS}1.4%</span></td></tr>
+          <tr><td>DC West &middot; 3 Separate Test Days</td><td>89 = 89</td><td>{MINUS}7.6%</td><td>{MINUS}14%</td><td><span class="badge-g">{MINUS}8.3% ({MINUS}6.0% strict)</span></td></tr>
+          <tr><td>DC Mountain &middot; 6 Multi-State Relay Days</td><td>127 = 127</td><td>{MINUS}257 best</td><td>0 viols</td><td><span class="badge-b">+0.98% ({MINUS}2.1% best)</span></td></tr>
         </table>
-        <p style="font-size:8.6px;color:#526273;margin-top:3px">*Under strict 1,850 cube, Legacy TMS manually overloaded 36 DC West trailers past 1,850 (+10 compliant trucks); cutting split deliveries still finishes cheaper. DC Mountain runs <b>101 vs. 102 routes</b> on its 5 standard-staffing boards.</p>
+        <p style="font-size:8.6px;color:#526273;margin-top:3px">*Under strict standard trailer capacity, legacy plans manually overloaded 36 DC West trailers (+10 compliant trucks); cutting split deliveries still finishes cheaper. DC Mountain runs <b>101 vs. 102 routes</b> on 5 standard-staffing days with zero violations.</p>
       </div>
 
       <div class="box">
         <h2>3. Target Fit &amp; Dispatcher Ergonomics <span>Built for real shift teams</span></h2>
         <ul>
           <li><b>Ideal fleets:</b> Grocery, food-service, beverage/bottlers, bakery/dairy, and retail/CPG organizations operating <b>private or dedicated fleets</b> (&ge;20 routes/day/DC).</li>
-          <li><b>Operational fit:</b> Multi-temp compartments &amp; bulkheads, urban curfews, mountain weight limits, LCV doubles, hub-and-spoke relays, and daily staffing caps.</li>
-          <li><b>Router in command:</b> Sub-second drag-and-drop stop moves, pallet/cube order splits, warehouse over-cube sign-off (never bypassing legal axle weight), and 20-step Undo/Reset.</li>
+          <li><b>Operational fit:</b> Multi-temperature compartments, urban curfews, mountain weight limits, double trailers, hub-and-spoke driver relays, and daily staffing limits.</li>
+          <li><b>Router in command:</b> Sub-second drag-and-drop stop moves, pallet/cube order splits, warehouse over-capacity sign-off (never bypassing legal axle weight), and 20-step Undo/Reset.</li>
         </ul>
       </div>
 
@@ -234,10 +234,10 @@ def build_html() -> str:
         </div>
         <div style="margin-top:8px;padding:7px 9px;background:#0F2942;color:#EAF4FF;border-radius:5px;font-size:8.9px;line-height:1.35">
           <div style="font:700 8.2px Bahnschrift,'Segoe UI',sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:#6AE3EE;margin-bottom:2px">15-Minute Live Demo Flow (Built-In Synthetic Data)</div>
-          <b>1.</b> Guided Demo &rarr; <b>2.</b> Solve 1 synthetic Excel board &rarr; <b>3.</b> Inspect map &amp; KPIs &rarr; <b>4.</b> Drag/split a stop with warehouse over-cube sign-off &rarr; <b>5.</b> Ask Routing Copilot a staffing what-if &rarr; <b>6.</b> Ask Routing Solution Agent how OR-Tools &amp; Azure Maps work.
+          <b>1.</b> Guided Demo &rarr; <b>2.</b> Solve 1 synthetic Excel board &rarr; <b>3.</b> Inspect map &amp; KPIs &rarr; <b>4.</b> Drag/split a stop with warehouse sign-off &rarr; <b>5.</b> Ask Routing Copilot a staffing what-if &rarr; <b>6.</b> Ask Routing Solution Agent how OR-Tools &amp; Azure Maps work.
         </div>
         <div style="margin-top:6px;padding:6px 9px;background:#EAF5FF;border:1px solid #B6D7F2;border-radius:5px;font-size:8.8px;line-height:1.32;color:#0F2942">
-          <b>Why &ldquo;Agents Wrapping Math&rdquo; Beats Legacy TMS:</b> Deterministic OR-Tools + Python enforce hard HOS, cube, and axle compliance while Microsoft Foundry unlocks plain-English what-ifs and <b>5.6%&ndash;8.9%</b> lower operating cost.
+          <b>Why &ldquo;Agents Wrapping Math&rdquo; Beats Legacy TMS:</b> Deterministic Google OR-Tools + Python enforce hard safety, hours, and axle compliance while Microsoft Foundry unlocks plain-English what-ifs, <b>5.6%&ndash;8.9%</b> lower cost, and <b>4.0%&ndash;7.6%</b> fewer miles.
         </div>
       </div>
     </div>
@@ -246,7 +246,7 @@ def build_html() -> str:
       <div class="box">
         <h2>5. Foundry Architecture <span>Zero-hallucination core</span></h2>
         {arch_svg()}
-        <p style="margin-top:3px"><b>Auditable by design:</b> The LLM <i>never</i> invents miles, drive times, weights, or release readiness. OR-Tools CVRPTW + Python domain passes compute every route and compliance check (<code>VIOLATION</code> vs. <code>WARNING</code>); Foundry agents orchestrate tools and explain tradeoffs.</p>
+        <p style="margin-top:3px"><b>Auditable by design:</b> The AI <i>never</i> guesses miles, drive times, weights, or safety compliance. Deterministic Google OR-Tools + Python enforce every route limit (<code>VIOLATION</code> vs. <code>WARNING</code>); Microsoft Foundry agents orchestrate tools and explain tradeoffs in plain English.</p>
       </div>
 
       <div class="box">
@@ -274,7 +274,7 @@ def build_html() -> str:
         <h2>8. Companion Repository Assets <span>100% synthetic &amp; shareable</span></h2>
         <ul>
           <li><b>Starter Repository:</b> <code>Agentic-Fleet-Routing</code> (FastAPI + OR-Tools + React UI + 16 FastMCP tools + Bicep IaC + 5 synthetic boards).</li>
-          <li><b>Equal-Cap Benchmark Deck:</b> <code>docs/ACME-Equal-Cap-Fleet-Benchmark.pdf</code> (13 slides: <code>-5.5%</code> to <code>-8.9%</code>, holdout &amp; cube ladder).</li>
+          <li><b>Equal-Cap Benchmark Deck:</b> <code>docs/ACME-Equal-Cap-Fleet-Benchmark.pdf</code> (13 slides: <code>-5.5%</code> to <code>-8.9%</code>, test days &amp; capacity curve).</li>
           <li><b>Dual-DC Benchmark &amp; Architecture:</b> <code>docs/ACME-Fleet-Routing-Benchmark.pdf</code> (13 slides) + <code>docs/Agentic-Fleet-Routing-Overview.pdf</code> (4-page brief).</li>
         </ul>
       </div>
