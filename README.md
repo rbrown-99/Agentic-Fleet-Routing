@@ -4,7 +4,9 @@
 
 > **100% Synthetic Reference Accelerator:** All distribution centers, store names (*Acme Market*, *Acme Fresh*, *Acme Express*), addresses, order boards, and driver schedules in this repository are synthetic demonstration datasets.
 >
-> **Executive Handout:** Download the 4-page printable architecture brief: [`docs/Agentic-Fleet-Routing-Overview.pdf`](docs/Agentic-Fleet-Routing-Overview.pdf) (regenerated via `python scripts/build_solution_overview_pdf.py`).
+> **Executive Handouts:**
+> - **Architecture Overview (4-page portrait brief):** [`docs/Agentic-Fleet-Routing-Overview.pdf`](docs/Agentic-Fleet-Routing-Overview.pdf) (`python scripts/build_solution_overview_pdf.py`)
+> - **Multi-DC Performance Benchmark Deck (13-slide landscape deck with Microsoft Foundry Architecture):** [`docs/ACME-Fleet-Routing-Benchmark.pdf`](docs/ACME-Fleet-Routing-Benchmark.pdf) (`python scripts/build_benchmark_pdf.py`)
 
 ---
 
