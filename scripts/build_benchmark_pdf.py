@@ -669,14 +669,14 @@ def slide_cover(truck_uri: str) -> str:
     </div>
   </div>
   <div style="position:absolute;left:0;top:0;width:24px;height:562px;background:repeating-linear-gradient(135deg,#00B7C3 0 12px,#0F2942 12px 24px)"></div>
-  <div style="position:absolute;left:74px;top:46px;background:#fff;border-radius:14px;padding:10px 18px;height:64px;display:flex;align-items:center;box-shadow:0 6px 18px rgba(0,0,0,.24)">{acme_badge_svg(True)}</div>
-  <div style="position:absolute;left:74px;top:134px;width:760px;color:#fff;z-index:4">
+  <div style="position:absolute;left:74px;top:42px;background:#fff;border-radius:14px;padding:10px 18px;height:62px;display:flex;align-items:center;box-shadow:0 6px 18px rgba(0,0,0,.24)">{acme_badge_svg(True)}</div>
+  <div style="position:absolute;left:74px;top:124px;width:760px;color:#fff;z-index:4">
     <div style="font:700 14.5px Bahnschrift,'Segoe UI';letter-spacing:3.4px;text-transform:uppercase;color:#9AD7FA">Agentic Fleet Routing  ·  Multi-DC Benchmark</div>
     <div style="font:900 56px/1.05 'Segoe UI Black','Segoe UI';margin:10px 0 12px;text-shadow:0 3px 14px rgba(8,26,46,.35)">Legacy TMS vs.<br>Agentic Fleet Routing</div>
-    <div style="font:400 19.5px/1.36 'Segoe UI';color:#E2F2FE;max-width:640px;text-shadow:0 2px 8px rgba(8,26,46,.35)">Measured live commercial-truck road-matrix performance across two cold-chain distribution networks — orchestrated by <b>Microsoft Foundry</b> agents and deterministic optimization.</div>
-    <div style="margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:nowrap">
+    <div style="font:400 19.5px/1.34 'Segoe UI';color:#E2F2FE;max-width:640px;text-shadow:0 2px 8px rgba(8,26,46,.35)">Measured live commercial-truck road-matrix performance across two cold-chain distribution networks — orchestrated by <b>Microsoft Foundry</b> agents and deterministic optimization.</div>
+    <div style="margin-top:16px;display:flex;align-items:center;gap:12px;flex-wrap:nowrap">
       <span style="display:inline-block;white-space:nowrap;background:#0078D4;padding:8px 16px;border-radius:8px;font:700 14px Bahnschrift,'Segoe UI';letter-spacing:1.8px;text-transform:uppercase;box-shadow:0 4px 12px rgba(0,0,0,.24)">Executive Benchmark</span>
-      <span style="display:inline-block;white-space:nowrap;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);padding:7px 14px;border-radius:8px;font:700 13.5px Bahnschrift,'Segoe UI';letter-spacing:1.3px">MICROSOFT FOUNDRY · AZURE MAPS · OR-TOOLS</span>
+      <span style="display:inline-block;white-space:nowrap;background:rgba(8,26,46,.78);border:1.5px solid rgba(154,215,250,.55);padding:7px 14px;border-radius:8px;font:700 13.5px Bahnschrift,'Segoe UI';letter-spacing:1.3px;box-shadow:0 4px 12px rgba(0,0,0,.22)">MICROSOFT FOUNDRY · AZURE MAPS · OR-TOOLS</span>
     </div>
   </div>
 </section>"""
